@@ -1,0 +1,45 @@
+name: Scrape latest data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "50 23 * * 1-5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scrape
+        run: |
+          node index.js > /tmp/scrape.sh
+          bash /tmp/scrape.sh
+
+      - name: Verify
+        run: |
+          for f in map-*.json perf-*.json; do
+            jq -e . "$f" > /dev/null
+          done
+          test "$(ls map-*.json | wc -l)" -eq 3
+          test "$(ls perf-*.json | wc -l)" -eq 21
+          node sec_all-to-markdown.js > /dev/null
+
+      - name: Commit
+        run: |
+          git config user.name "Automated"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Latest data: $(date -u '+%a %b %d %T UTC %Y')"
+          git push
