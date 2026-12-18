@@ -10,17 +10,17 @@
             {
               "name": "VYLR",
               "description": "Vylor Inc",
-              "value": 44449
+              "value": 44930
             },
             {
               "name": "CF",
               "description": "CF Industries Holdings Inc",
-              "value": 15421
+              "value": 15663
             },
             {
               "name": "MOS",
               "description": "Mosaic Company",
-              "value": 6638
+              "value": 6555
             }
           ]
         },
@@ -30,17 +30,17 @@
             {
               "name": "CRH",
               "description": "CRH Plc",
-              "value": 56086
+              "value": 56718
             },
             {
               "name": "MLM",
               "description": "Martin Marietta Materials Inc",
-              "value": 38472
+              "value": 38207
             },
             {
               "name": "VMC",
               "description": "Vulcan Materials Co",
-              "value": 35739
+              "value": 35596
             }
           ]
         },
@@ -50,7 +50,7 @@
             {
               "name": "DOW",
               "description": "Dow Inc",
-              "value": 18119
+              "value": 18640
             }
           ]
         },
@@ -60,7 +60,7 @@
             {
               "name": "FCX",
               "description": "Freeport-McMoRan Inc",
-              "value": 69035
+              "value": 72450
             }
           ]
         },
@@ -70,7 +70,7 @@
             {
               "name": "NEM",
               "description": "Newmont Corp",
-              "value": 106891
+              "value": 108814
             }
           ]
         },
@@ -80,47 +80,47 @@
             {
               "name": "LIN",
               "description": "Linde Plc",
-              "value": 223992
+              "value": 225979
             },
             {
               "name": "ECL",
               "description": "Ecolab Inc",
-              "value": 83276
+              "value": 83804
             },
             {
               "name": "SHW",
               "description": "Sherwin-Williams Co",
-              "value": 80920
+              "value": 81294
             },
             {
               "name": "APD",
               "description": "Air Products & Chemicals Inc",
-              "value": 62775
+              "value": 64321
             },
             {
               "name": "PPG",
               "description": "PPG Industries Inc",
-              "value": 25006
+              "value": 25180
             },
             {
               "name": "DD",
               "description": "DuPont de Nemours Inc",
-              "value": 19741
+              "value": 20159
             },
             {
               "name": "IFF",
               "description": "International Flavors & Fragrances Inc",
-              "value": 19526
+              "value": 19838
             },
             {
               "name": "LYB",
               "description": "LyondellBasell Industries NV",
-              "value": 14507
+              "value": 15031
             },
             {
               "name": "ALB",
               "description": "Albemarle Corp",
-              "value": 9234
+              "value": 9696
             }
           ]
         },
@@ -130,12 +130,12 @@
             {
               "name": "NUE",
               "description": "Nucor Corp",
-              "value": 54810
+              "value": 57075
             },
             {
               "name": "STLD",
               "description": "Steel Dynamics Inc",
-              "value": 29750
+              "value": 29128
             }
           ]
         }
@@ -150,12 +150,12 @@
             {
               "name": "APP",
               "description": "Applovin Corp",
-              "value": 148502
+              "value": 149122
             },
             {
               "name": "OMC",
               "description": "Omnicom Group Inc",
-              "value": 23217
+              "value": 23383
             }
           ]
         },
@@ -165,7 +165,7 @@
             {
               "name": "TTWO",
               "description": "Take-Two Interactive Software Inc",
-              "value": 37738
+              "value": 38470
             }
           ]
         },
@@ -175,37 +175,37 @@
             {
               "name": "NFLX",
               "description": "Netflix Inc",
-              "value": 244737
+              "value": 248351
             },
             {
               "name": "DIS",
               "description": "Walt Disney Co",
-              "value": 215622
+              "value": 215844
             },
             {
               "name": "LYV",
               "description": "Live Nation Entertainment Inc",
-              "value": 45362
-            },
-            {
-              "name": "TKO",
-              "description": "TKO Group Holdings Inc",
-              "value": 41735
+              "value": 44327
             },
             {
               "name": "SKYD",
               "description": "Skydance Corp",
-              "value": 38538
+              "value": 42624
+            },
+            {
+              "name": "TKO",
+              "description": "TKO Group Holdings Inc",
+              "value": 39708
             },
             {
               "name": "FOXA",
               "description": "Fox Corp",
-              "value": 37487
+              "value": 37149
             },
             {
               "name": "NWSA",
               "description": "News Corp",
-              "value": 14434
+              "value": 14435
             }
           ]
         },
@@ -215,17 +215,17 @@
             {
               "name": "GOOGL",
               "description": "Alphabet Inc",
-              "value": 3230881
+              "value": 3397965
             },
             {
               "name": "META",
               "description": "Meta Platforms Inc",
-              "value": 1732901
+              "value": 1799082
             },
             {
               "name": "RDDT",
               "description": "Reddit Inc",
-              "value": 18892
+              "value": 19412
             }
           ]
         },
@@ -235,32 +235,32 @@
             {
               "name": "VZ",
               "description": "Verizon Communications Inc",
-              "value": 198236
+              "value": 200889
             },
             {
               "name": "TMUS",
               "description": "T-Mobile US Inc",
-              "value": 163202
+              "value": 165755
             },
             {
               "name": "T",
               "description": "AT&T Inc",
-              "value": 151099
+              "value": 153322
             },
             {
               "name": "CMCSA",
               "description": "Comcast Corp",
-              "value": 90870
+              "value": 90693
             },
             {
               "name": "ECHO",
               "description": "EchoStar Corp",
-              "value": 27593
+              "value": 29069
             },
             {
               "name": "CHTR",
               "description": "Charter Communications Inc",
-              "value": 22226
+              "value": 22328
             }
           ]
         }
@@ -275,7 +275,7 @@
             {
               "name": "RL",
               "description": "Ralph Lauren Corp",
-              "value": 22664
+              "value": 22229
             }
           ]
         },
@@ -285,17 +285,17 @@
             {
               "name": "TJX",
               "description": "TJX Companies Inc",
-              "value": 152983
+              "value": 151867
             },
             {
               "name": "ROST",
               "description": "Ross Stores Inc",
-              "value": 62969
+              "value": 63039
             },
             {
               "name": "LULU",
               "description": "Lululemon Athletica Inc",
-              "value": 10229
+              "value": 10441
             }
           ]
         },
@@ -305,7 +305,7 @@
             {
               "name": "CVNA",
               "description": "Carvana Co",
-              "value": 84664
+              "value": 85359
             }
           ]
         },
@@ -315,17 +315,17 @@
             {
               "name": "TSLA",
               "description": "Tesla Inc",
-              "value": 1437065
+              "value": 1486356
             },
             {
               "name": "GM",
               "description": "General Motors Company",
-              "value": 69635
+              "value": 70327
             },
             {
               "name": "F",
               "description": "Ford Motor Co",
-              "value": 45642
+              "value": 46361
             }
           ]
         },
@@ -335,22 +335,22 @@
             {
               "name": "ORLY",
               "description": "O'Reilly Automotive Inc",
-              "value": 68920
+              "value": 69858
             },
             {
               "name": "AZO",
               "description": "Autozone Inc",
-              "value": 46639
+              "value": 47211
             },
             {
               "name": "GPC",
               "description": "Genuine Parts Co",
-              "value": 15522
+              "value": 15956
             },
             {
               "name": "APTV",
               "description": "Aptiv Plc",
-              "value": 7075
+              "value": 7328
             }
           ]
         },
@@ -360,12 +360,12 @@
             {
               "name": "NKE",
               "description": "Nike Inc",
-              "value": 49892
+              "value": 50515
             },
             {
               "name": "DECK",
               "description": "Deckers Outdoor Corp",
-              "value": 9852
+              "value": 9934
             }
           ]
         },
@@ -375,7 +375,7 @@
             {
               "name": "SN",
               "description": "SharkNinja Inc",
-              "value": 34192
+              "value": 35008
             }
           ]
         },
@@ -385,12 +385,12 @@
             {
               "name": "HD",
               "description": "Home Depot Inc",
-              "value": 327834
+              "value": 329401
             },
             {
               "name": "LOW",
               "description": "Lowe's Cos. Inc",
-              "value": 120911
+              "value": 120984
             }
           ]
         },
@@ -400,17 +400,17 @@
             {
               "name": "AMZN",
               "description": "Amazon.com Inc",
-              "value": 2706420
+              "value": 2805252
             },
             {
               "name": "DASH",
               "description": "DoorDash Inc",
-              "value": 72403
+              "value": 74095
             },
             {
               "name": "EBAY",
               "description": "EBay Inc",
-              "value": 44427
+              "value": 43738
             }
           ]
         },
@@ -420,7 +420,7 @@
             {
               "name": "HAS",
               "description": "Hasbro Inc",
-              "value": 16490
+              "value": 16105
             }
           ]
         },
@@ -430,12 +430,12 @@
             {
               "name": "MAR",
               "description": "Marriott International Inc",
-              "value": 101913
+              "value": 102543
             },
             {
               "name": "HLT",
               "description": "Hilton Worldwide Holdings Inc",
-              "value": 77941
+              "value": 77990
             }
           ]
         },
@@ -445,7 +445,7 @@
             {
               "name": "TPR",
               "description": "Tapestry Inc",
-              "value": 23389
+              "value": 23348
             }
           ]
         },
@@ -455,32 +455,32 @@
             {
               "name": "PKG",
               "description": "Packaging Corp Of America",
-              "value": 20703
+              "value": 20570
             },
             {
               "name": "SW",
               "description": "Smurfit WestRock plc",
-              "value": 19588
+              "value": 19650
             },
             {
               "name": "AMCR",
               "description": "Amcor Plc",
-              "value": 18535
+              "value": 18716
             },
             {
               "name": "BALL",
               "description": "Ball Corp",
-              "value": 16328
+              "value": 16133
             },
             {
               "name": "IP",
               "description": "International Paper Co",
-              "value": 15443
+              "value": 15544
             },
             {
               "name": "AVY",
               "description": "Avery Dennison Corp",
-              "value": 12949
+              "value": 13027
             }
           ]
         },
@@ -490,7 +490,7 @@
             {
               "name": "ROL",
               "description": "Rollins Inc",
-              "value": 17305
+              "value": 17458
             }
           ]
         },
@@ -500,22 +500,22 @@
             {
               "name": "DHI",
               "description": "D.R. Horton Inc",
-              "value": 35480
+              "value": 35378
             },
             {
               "name": "PHM",
               "description": "PulteGroup Inc",
-              "value": 21115
+              "value": 21196
             },
             {
               "name": "LEN",
               "description": "Lennar Corp",
-              "value": 16567
+              "value": 15670
             },
             {
               "name": "NVR",
               "description": "NVR Inc",
-              "value": 13018
+              "value": 13270
             }
           ]
         },
@@ -525,17 +525,17 @@
             {
               "name": "LVS",
               "description": "Las Vegas Sands Corp",
-              "value": 21468
+              "value": 22239
             },
             {
               "name": "MGM",
               "description": "MGM Resorts International",
-              "value": 8238
+              "value": 8628
             },
             {
               "name": "WYNN",
               "description": "Wynn Resorts Ltd",
-              "value": 8144
+              "value": 8425
             }
           ]
         },
@@ -545,32 +545,32 @@
             {
               "name": "MCD",
               "description": "McDonald's Corp",
-              "value": 196914
+              "value": 197394
             },
             {
               "name": "SBUX",
               "description": "Starbucks Corp",
-              "value": 114705
-            },
-            {
-              "name": "CMG",
-              "description": "Chipotle Mexican Grill",
-              "value": 44856
+              "value": 117179
             },
             {
               "name": "YUM",
               "description": "Yum Brands Inc",
-              "value": 44260
+              "value": 43976
+            },
+            {
+              "name": "CMG",
+              "description": "Chipotle Mexican Grill",
+              "value": 43755
             },
             {
               "name": "DRI",
               "description": "Darden Restaurants Inc",
-              "value": 25806
+              "value": 26194
             },
             {
               "name": "DPZ",
               "description": "Dominos Pizza Inc",
-              "value": 11912
+              "value": 11891
             }
           ]
         },
@@ -580,27 +580,27 @@
             {
               "name": "CASY",
               "description": "Casey's General Stores Inc",
-              "value": 27611
+              "value": 27776
             },
             {
               "name": "ULTA",
               "description": "Ulta Beauty Inc",
-              "value": 25968
+              "value": 26040
             },
             {
               "name": "WSM",
               "description": "Williams-Sonoma Inc",
-              "value": 21341
+              "value": 21107
             },
             {
               "name": "BBY",
               "description": "Best Buy Co Inc",
-              "value": 19484
+              "value": 19498
             },
             {
               "name": "TSCO",
               "description": "Tractor Supply Co",
-              "value": 17917
+              "value": 18513
             }
           ]
         },
@@ -608,34 +608,34 @@
           "name": "Travel Services",
           "children": [
             {
-              "name": "ABNB",
-              "description": "Airbnb Inc",
-              "value": 108732
-            },
-            {
               "name": "BKNG",
               "description": "Booking Holdings Inc",
-              "value": 108647
+              "value": 110224
+            },
+            {
+              "name": "ABNB",
+              "description": "Airbnb Inc",
+              "value": 108876
             },
             {
               "name": "RCL",
               "description": "Royal Caribbean Group",
-              "value": 81892
+              "value": 82135
             },
             {
               "name": "CCL",
               "description": "Carnival Corp Ltd",
-              "value": 38563
+              "value": 39451
             },
             {
               "name": "EXPE",
               "description": "Expedia Group Inc",
-              "value": 27258
+              "value": 27706
             },
             {
               "name": "NCLH",
               "description": "Norwegian Cruise Line Holdings Ltd",
-              "value": 8207
+              "value": 8377
             }
           ]
         }
@@ -650,7 +650,7 @@
             {
               "name": "STZ",
               "description": "Constellation Brands Inc",
-              "value": 23339
+              "value": 22970
             }
           ]
         },
@@ -660,22 +660,22 @@
             {
               "name": "KO",
               "description": "Coca-Cola Co",
-              "value": 400679
+              "value": 399174
             },
             {
               "name": "PEP",
               "description": "PepsiCo Inc",
-              "value": 185469
+              "value": 185973
             },
             {
               "name": "MNST",
               "description": "Monster Beverage Corp",
-              "value": 86013
+              "value": 85759
             },
             {
               "name": "KDP",
               "description": "Keurig Dr Pepper Inc",
-              "value": 45874
+              "value": 46512
             }
           ]
         },
@@ -685,7 +685,7 @@
             {
               "name": "BF-B",
               "description": "Brown-Forman Corp",
-              "value": 12829
+              "value": 12616
             }
           ]
         },
@@ -695,12 +695,12 @@
             {
               "name": "MDLZ",
               "description": "Mondelez International Inc",
-              "value": 79229
+              "value": 79267
             },
             {
               "name": "HSY",
               "description": "Hershey Company",
-              "value": 33620
+              "value": 33930
             }
           ]
         },
@@ -710,27 +710,27 @@
             {
               "name": "WMT",
               "description": "Walmart Inc",
-              "value": 945703
+              "value": 951167
             },
             {
               "name": "COST",
               "description": "Costco Wholesale Corp",
-              "value": 449797
+              "value": 452544
             },
             {
               "name": "TGT",
               "description": "Target Corp",
-              "value": 73512
+              "value": 73883
             },
             {
               "name": "DG",
               "description": "Dollar General Corp",
-              "value": 29978
+              "value": 30671
             },
             {
               "name": "DLTR",
               "description": "Dollar Tree Inc",
-              "value": 27276
+              "value": 27423
             }
           ]
         },
@@ -740,17 +740,17 @@
             {
               "name": "ADM",
               "description": "Archer Daniels Midland Co",
-              "value": 28950
+              "value": 29374
             },
             {
               "name": "TSN",
               "description": "Tyson Foods Inc",
-              "value": 21376
+              "value": 21081
             },
             {
               "name": "BG",
               "description": "Bunge Global SA",
-              "value": 16592
+              "value": 16884
             }
           ]
         },
@@ -759,8 +759,8 @@
           "children": [
             {
               "name": "SYY",
-              "description": "Sysco Corp",
-              "value": 37250
+              "description": "Sysco Holdings Corp",
+              "value": 37334
             }
           ]
         },
@@ -770,7 +770,7 @@
             {
               "name": "KR",
               "description": "Kroger Co",
-              "value": 39258
+              "value": 39276
             }
           ]
         },
@@ -780,7 +780,7 @@
             {
               "name": "PG",
               "description": "Procter & Gamble Co",
-              "value": 400467
+              "value": 398427
             },
             {
               "name": "CL",
@@ -790,22 +790,22 @@
             {
               "name": "KMB",
               "description": "Kimberly-Clark Corp",
-              "value": 62828
+              "value": 62773
             },
             {
               "name": "EL",
               "description": "Estee Lauder Cos. Inc",
-              "value": 38226
+              "value": 38070
             },
             {
               "name": "CHD",
               "description": "Church & Dwight Co Inc",
-              "value": 25956
+              "value": 25879
             },
             {
               "name": "CLX",
               "description": "Clorox Co",
-              "value": 13238
+              "value": 13175
             }
           ]
         },
@@ -815,27 +815,27 @@
             {
               "name": "KHC",
               "description": "Kraft Heinz Co",
-              "value": 27595
+              "value": 27820
             },
             {
               "name": "GIS",
               "description": "General Mills Inc",
-              "value": 16196
+              "value": 16468
             },
             {
               "name": "SJM",
               "description": "J.M. Smucker Co",
-              "value": 13298
+              "value": 13241
             },
             {
               "name": "MKC",
               "description": "McCormick & Co Inc",
-              "value": 12626
+              "value": 12647
             },
             {
               "name": "HRL",
               "description": "Hormel Foods Corp",
-              "value": 10017
+              "value": 10171
             }
           ]
         },
@@ -845,12 +845,12 @@
             {
               "name": "PM",
               "description": "Philip Morris International Inc",
-              "value": 276053
+              "value": 278875
             },
             {
               "name": "MO",
               "description": "Altria Group Inc",
-              "value": 124292
+              "value": 126022
             }
           ]
         }
@@ -865,47 +865,47 @@
             {
               "name": "COP",
               "description": "Conoco Phillips",
-              "value": 146066
+              "value": 150239
             },
             {
               "name": "EOG",
               "description": "EOG Resources Inc",
-              "value": 69606
+              "value": 71862
             },
             {
               "name": "OXY",
               "description": "Occidental Petroleum Corp",
-              "value": 48335
+              "value": 49235
             },
             {
               "name": "FANG",
               "description": "Diamondback Energy Inc",
-              "value": 45390
+              "value": 46479
             },
             {
               "name": "DVN",
               "description": "Devon Energy Corp",
-              "value": 44939
+              "value": 45452
             },
             {
               "name": "EQT",
               "description": "EQT Corp",
-              "value": 28444
-            },
-            {
-              "name": "EXE",
-              "description": "Expand Energy Corp",
-              "value": 18523
+              "value": 28613
             },
             {
               "name": "TPL",
               "description": "Texas Pacific Land Corp",
-              "value": 17967
+              "value": 18939
+            },
+            {
+              "name": "EXE",
+              "description": "Expand Energy Corp",
+              "value": 18781
             },
             {
               "name": "APA",
               "description": "APA Corp",
-              "value": 12776
+              "value": 13141
             }
           ]
         },
@@ -915,17 +915,17 @@
             {
               "name": "SLB",
               "description": "SLB Ltd",
-              "value": 61846
+              "value": 64074
             },
             {
               "name": "BKR",
               "description": "Baker Hughes Co",
-              "value": 44083
+              "value": 45423
             },
             {
               "name": "HAL",
               "description": "Halliburton Co",
-              "value": 22895
+              "value": 23705
             }
           ]
         },
@@ -935,12 +935,12 @@
             {
               "name": "XOM",
               "description": "ExxonMobil Holdings Corp",
-              "value": 599238
+              "value": 612414
             },
             {
               "name": "CVX",
               "description": "Chevron Corp",
-              "value": 378953
+              "value": 386677
             }
           ]
         },
@@ -950,22 +950,22 @@
             {
               "name": "WMB",
               "description": "Williams Cos Inc",
-              "value": 86014
+              "value": 87977
             },
             {
               "name": "KMI",
               "description": "Kinder Morgan Inc",
-              "value": 68881
+              "value": 70819
             },
             {
               "name": "TRGP",
               "description": "Targa Resources Corp",
-              "value": 62302
+              "value": 64108
             },
             {
               "name": "OKE",
               "description": "Oneok Inc",
-              "value": 53916
+              "value": 55826
             }
           ]
         },
@@ -975,17 +975,17 @@
             {
               "name": "VLO",
               "description": "Valero Energy Corp",
-              "value": 93002
+              "value": 96910
             },
             {
               "name": "MPC",
               "description": "Marathon Petroleum Corp",
-              "value": 92704
+              "value": 96116
             },
             {
               "name": "PSX",
               "description": "Phillips 66",
-              "value": 91659
+              "value": 94179
             }
           ]
         }
@@ -1000,67 +1000,67 @@
             {
               "name": "BLK",
               "description": "Blackrock Inc",
-              "value": 175414
+              "value": 177106
             },
             {
               "name": "BX",
               "description": "Blackstone Inc",
-              "value": 133905
+              "value": 137867
             },
             {
               "name": "KKR",
               "description": "KKR & Co Inc",
-              "value": 76697
+              "value": 79793
             },
             {
               "name": "APO",
               "description": "Apollo Global Management Inc",
-              "value": 62793
+              "value": 66920
             },
             {
               "name": "STT",
               "description": "State Street Corp",
-              "value": 40994
+              "value": 42096
             },
             {
               "name": "ARES",
               "description": "Ares Management Corp",
-              "value": 40434
+              "value": 41511
             },
             {
               "name": "AMP",
               "description": "Ameriprise Financial Inc",
-              "value": 39528
+              "value": 40318
             },
             {
               "name": "RJF",
               "description": "Raymond James Financial Inc",
-              "value": 28159
+              "value": 28644
             },
             {
               "name": "NTRS",
               "description": "Northern Trust Corp",
-              "value": 27329
-            },
-            {
-              "name": "TROW",
-              "description": "T. Rowe Price Group Inc",
-              "value": 19647
+              "value": 27930
             },
             {
               "name": "PFG",
               "description": "Principal Financial Group Inc",
-              "value": 19626
+              "value": 20099
+            },
+            {
+              "name": "TROW",
+              "description": "T. Rowe Price Group Inc",
+              "value": 20014
             },
             {
               "name": "BEN",
               "description": "Franklin Templeton Inc",
-              "value": 15708
+              "value": 15979
             },
             {
               "name": "IVZ",
               "description": "Invesco Ltd",
-              "value": 11841
+              "value": 12100
             }
           ]
         },
@@ -1070,27 +1070,27 @@
             {
               "name": "JPM",
               "description": "JPMorgan Chase & Co",
-              "value": 775465
+              "value": 799073
             },
             {
               "name": "BAC",
               "description": "Bank Of America Corp",
-              "value": 308991
+              "value": 318169
             },
             {
               "name": "WFC",
               "description": "Wells Fargo & Co",
-              "value": 222857
+              "value": 230992
             },
             {
               "name": "C",
               "description": "Citigroup Inc",
-              "value": 174558
+              "value": 179209
             },
             {
               "name": "BNY",
               "description": "Bank Of New York Mellon Corp",
-              "value": 91097
+              "value": 93748
             }
           ]
         },
@@ -1100,47 +1100,47 @@
             {
               "name": "USB",
               "description": "U.S. Bancorp",
-              "value": 79064
+              "value": 80762
             },
             {
               "name": "PNC",
               "description": "PNC Financial Services Group Inc",
-              "value": 75975
+              "value": 77772
             },
             {
               "name": "TFC",
               "description": "Truist Financial Corp",
-              "value": 48910
+              "value": 50193
             },
             {
               "name": "FITB",
               "description": "Fifth Third Bancorp",
-              "value": 40691
+              "value": 41541
             },
             {
               "name": "MTB",
               "description": "M & T Bank Corp",
-              "value": 26537
+              "value": 26960
             },
             {
               "name": "HBAN",
               "description": "Huntington Bancshares Inc",
-              "value": 25878
+              "value": 26341
             },
             {
               "name": "CFG",
               "description": "Citizens Financial Group Inc",
-              "value": 22372
+              "value": 22855
             },
             {
               "name": "RF",
               "description": "Regions Financial Corp",
-              "value": 19973
+              "value": 20304
             },
             {
               "name": "KEY",
               "description": "Keycorp",
-              "value": 18385
+              "value": 18796
             }
           ]
         },
@@ -1150,27 +1150,27 @@
             {
               "name": "MS",
               "description": "Morgan Stanley",
-              "value": 252213
+              "value": 262279
             },
             {
               "name": "GS",
               "description": "Goldman Sachs Group Inc",
-              "value": 228711
+              "value": 234933
             },
             {
               "name": "SCHW",
               "description": "Charles Schwab Corp",
-              "value": 154512
+              "value": 158724
             },
             {
               "name": "HOOD",
               "description": "Robinhood Markets Inc",
-              "value": 58172
+              "value": 65223
             },
             {
               "name": "IBKR",
               "description": "Interactive Brokers Group Inc",
-              "value": 34504
+              "value": 36371
             }
           ]
         },
@@ -1180,32 +1180,32 @@
             {
               "name": "V",
               "description": "Visa Inc",
-              "value": 776285
+              "value": 784957
             },
             {
               "name": "MA",
               "description": "Mastercard Incorporated",
-              "value": 559853
+              "value": 562579
             },
             {
               "name": "AXP",
               "description": "American Express Co",
-              "value": 193836
+              "value": 199905
             },
             {
               "name": "COF",
               "description": "Capital One Financial Corp",
-              "value": 98357
+              "value": 101822
             },
             {
               "name": "PYPL",
               "description": "PayPal Holdings Inc",
-              "value": 44581
+              "value": 45055
             },
             {
               "name": "SYF",
               "description": "Synchrony Financial",
-              "value": 18703
+              "value": 19251
             }
           ]
         },
@@ -1215,47 +1215,47 @@
             {
               "name": "SPGI",
               "description": "S&P Global Inc",
-              "value": 129939
+              "value": 131609
             },
             {
               "name": "CME",
               "description": "CME Group Inc",
-              "value": 109900
+              "value": 109764
             },
             {
               "name": "ICE",
               "description": "Intercontinental Exchange Inc",
-              "value": 97012
+              "value": 97225
             },
             {
               "name": "MCO",
               "description": "Moody's Corp",
-              "value": 79995
+              "value": 80307
             },
             {
               "name": "NDAQ",
               "description": "Nasdaq Inc",
-              "value": 60641
+              "value": 61296
             },
             {
               "name": "MSCI",
               "description": "MSCI Inc",
-              "value": 45213
+              "value": 45081
             },
             {
               "name": "CBOE",
               "description": "Cboe Global Markets Inc",
-              "value": 37929
+              "value": 37999
             },
             {
               "name": "COIN",
               "description": "Coinbase Global Inc",
-              "value": 22921
+              "value": 24589
             },
             {
               "name": "FDS",
               "description": "Factset Research Systems Inc",
-              "value": 10665
+              "value": 10411
             }
           ]
         },
@@ -1265,22 +1265,22 @@
             {
               "name": "BRK-B",
               "description": "Berkshire Hathaway Inc",
-              "value": 1185033
+              "value": 1204159
             },
             {
               "name": "AIG",
               "description": "American International Group Inc",
-              "value": 37996
+              "value": 38240
             },
             {
               "name": "HIG",
               "description": "Hartford Insurance Group Inc",
-              "value": 32878
+              "value": 33151
             },
             {
               "name": "ACGL",
               "description": "Arch Capital Group Ltd",
-              "value": 32250
+              "value": 32458
             }
           ]
         },
@@ -1290,22 +1290,22 @@
             {
               "name": "AFL",
               "description": "Aflac Inc",
-              "value": 55584
+              "value": 56044
             },
             {
               "name": "MET",
               "description": "Metlife Inc",
-              "value": 54040
+              "value": 55843
             },
             {
               "name": "PRU",
               "description": "Prudential Financial Inc",
-              "value": 35696
+              "value": 36550
             },
             {
               "name": "GL",
               "description": "Globe Life Inc",
-              "value": 10620
+              "value": 10507
             }
           ]
         },
@@ -1315,42 +1315,42 @@
             {
               "name": "CB",
               "description": "Chubb Limited",
-              "value": 133147
+              "value": 134805
             },
             {
               "name": "PGR",
               "description": "Progressive Corp",
-              "value": 128925
+              "value": 130450
             },
             {
               "name": "TRV",
               "description": "Travelers Companies Inc",
-              "value": 76234
+              "value": 77369
             },
             {
               "name": "ALL",
               "description": "Allstate Corp",
-              "value": 60595
-            },
-            {
-              "name": "WRB",
-              "description": "W.R. Berkley Corp",
-              "value": 26619
+              "value": 62350
             },
             {
               "name": "CINF",
               "description": "Cincinnati Financial Corp",
-              "value": 26499
+              "value": 26883
+            },
+            {
+              "name": "WRB",
+              "description": "W.R. Berkley Corp",
+              "value": 26630
             },
             {
               "name": "L",
               "description": "Loews Corp",
-              "value": 20673
+              "value": 20734
             },
             {
               "name": "AIZ",
               "description": "Assurant Inc",
-              "value": 14541
+              "value": 14539
             }
           ]
         },
@@ -1360,7 +1360,7 @@
             {
               "name": "EG",
               "description": "Everest Group Ltd",
-              "value": 14245
+              "value": 14323
             }
           ]
         },
@@ -1370,32 +1370,32 @@
             {
               "name": "MRSH",
               "description": "Marsh",
-              "value": 98308
+              "value": 97790
             },
             {
               "name": "AJG",
               "description": "Arthur J. Gallagher & Co",
-              "value": 70548
+              "value": 70587
             },
             {
               "name": "AON",
               "description": "Aon Plc",
-              "value": 66477
+              "value": 67146
             },
             {
               "name": "WTW",
               "description": "Willis Towers Watson Public Limited Co",
-              "value": 31538
+              "value": 31556
             },
             {
               "name": "BRO",
               "description": "Brown & Brown Inc",
-              "value": 23752
+              "value": 23673
             },
             {
               "name": "ERIE",
               "description": "Erie Indemnity Co",
-              "value": 11639
+              "value": 11776
             }
           ]
         },
@@ -1405,7 +1405,7 @@
             {
               "name": "RKT",
               "description": "Rocket Companies Inc",
-              "value": 44044
+              "value": 43108
             }
           ]
         }
@@ -1420,22 +1420,22 @@
             {
               "name": "VRTX",
               "description": "Vertex Pharmaceuticals Inc",
-              "value": 131064
+              "value": 133957
             },
             {
               "name": "REGN",
               "description": "Regeneron Pharmaceuticals Inc",
-              "value": 105760
+              "value": 105884
             },
             {
               "name": "MRNA",
               "description": "Moderna Inc",
-              "value": 89352
+              "value": 97939
             },
             {
               "name": "INCY",
               "description": "Incyte Corp",
-              "value": 23702
+              "value": 24126
             }
           ]
         },
@@ -1445,62 +1445,62 @@
             {
               "name": "TMO",
               "description": "Thermo Fisher Scientific Inc",
-              "value": 258787
+              "value": 263826
             },
             {
               "name": "DHR",
               "description": "Danaher Corp",
-              "value": 162684
+              "value": 164739
             },
             {
               "name": "IDXX",
               "description": "Idexx Laboratories Inc",
-              "value": 55077
+              "value": 55694
             },
             {
               "name": "A",
               "description": "Agilent Technologies Inc",
-              "value": 51694
+              "value": 52196
             },
             {
               "name": "WAT",
               "description": "Waters Corp",
-              "value": 47209
+              "value": 47612
             },
             {
               "name": "IQV",
               "description": "IQVIA Holdings Inc",
-              "value": 44094
+              "value": 44313
             },
             {
               "name": "ILMN",
               "description": "Illumina Inc",
-              "value": 33994
+              "value": 34976
             },
             {
               "name": "MTD",
               "description": "Mettler-Toledo International Inc",
-              "value": 33076
+              "value": 33029
             },
             {
               "name": "LH",
               "description": "Labcorp Holdings Inc",
-              "value": 30832
+              "value": 31009
             },
             {
               "name": "DGX",
               "description": "Quest Diagnostics Inc",
-              "value": 29547
+              "value": 29851
             },
             {
               "name": "RVTY",
               "description": "Revvity Inc",
-              "value": 17434
+              "value": 17593
             },
             {
               "name": "CRL",
               "description": "Charles River Laboratories International Inc",
-              "value": 16233
+              "value": 16344
             }
           ]
         },
@@ -1510,47 +1510,47 @@
             {
               "name": "LLY",
               "description": "Lilly(Eli) & Co",
-              "value": 1252235
+              "value": 1246487
             },
             {
               "name": "JNJ",
               "description": "Johnson & Johnson",
-              "value": 610253
+              "value": 608857
             },
             {
               "name": "ABBV",
               "description": "Abbvie Inc",
-              "value": 502887
+              "value": 503559
             },
             {
               "name": "MRK",
               "description": "Merck & Co Inc",
-              "value": 331009
+              "value": 339933
             },
             {
               "name": "AMGN",
               "description": "AMGEN Inc",
-              "value": 252557
+              "value": 255283
             },
             {
               "name": "GILD",
               "description": "Gilead Sciences Inc",
-              "value": 192550
+              "value": 191707
             },
             {
               "name": "PFE",
               "description": "Pfizer Inc",
-              "value": 145346
+              "value": 148253
             },
             {
               "name": "BMY",
               "description": "Bristol-Myers Squibb Co",
-              "value": 109277
+              "value": 110238
             },
             {
               "name": "BIIB",
               "description": "Biogen Inc",
-              "value": 44178
+              "value": 43832
             }
           ]
         },
@@ -1560,12 +1560,12 @@
             {
               "name": "ZTS",
               "description": "Zoetis Inc",
-              "value": 31030
+              "value": 31977
             },
             {
               "name": "VTRS",
               "description": "Viatris Inc",
-              "value": 22115
+              "value": 22471
             }
           ]
         },
@@ -1575,7 +1575,7 @@
             {
               "name": "VEEV",
               "description": "Veeva Systems Inc",
-              "value": 43620
+              "value": 43468
             }
           ]
         },
@@ -1585,32 +1585,32 @@
             {
               "name": "UNH",
               "description": "Unitedhealth Group Inc",
-              "value": 303644
+              "value": 312855
             },
             {
               "name": "CVS",
               "description": "CVS Health Corp",
-              "value": 98187
+              "value": 100144
             },
             {
               "name": "ELV",
               "description": "Elevance Health Inc",
-              "value": 77259
+              "value": 79282
             },
             {
               "name": "CI",
               "description": "Cigna Group",
-              "value": 65191
+              "value": 66866
             },
             {
               "name": "HUM",
               "description": "Humana Inc",
-              "value": 51151
+              "value": 51537
             },
             {
               "name": "CNC",
               "description": "Centene Corp",
-              "value": 29437
+              "value": 30808
             }
           ]
         },
@@ -1620,17 +1620,17 @@
             {
               "name": "HCA",
               "description": "HCA Healthcare Inc",
-              "value": 100053
+              "value": 101041
             },
             {
               "name": "UHS",
               "description": "Universal Health Services Inc",
-              "value": 10534
+              "value": 10520
             },
             {
               "name": "DVA",
               "description": "DaVita Inc",
-              "value": 9778
+              "value": 10245
             }
           ]
         },
@@ -1640,52 +1640,52 @@
             {
               "name": "ABT",
               "description": "Abbott Laboratories",
-              "value": 181490
+              "value": 179585
             },
             {
               "name": "MDT",
               "description": "Medtronic Plc",
-              "value": 115833
+              "value": 114533
             },
             {
               "name": "SYK",
               "description": "Stryker Corp",
-              "value": 110857
+              "value": 110735
             },
             {
               "name": "BSX",
               "description": "Boston Scientific Corp",
-              "value": 66255
+              "value": 65719
             },
             {
               "name": "EW",
               "description": "Edwards Lifesciences Corp",
-              "value": 61347
+              "value": 61123
             },
             {
               "name": "GEHC",
               "description": "GE HealthCare Technologies Inc",
-              "value": 34896
+              "value": 34693
             },
             {
               "name": "DXCM",
               "description": "Dexcom Inc",
-              "value": 29042
+              "value": 29650
             },
             {
               "name": "STE",
               "description": "Steris Plc",
-              "value": 24264
+              "value": 24003
             },
             {
               "name": "ZBH",
               "description": "Zimmer Biomet Holdings Inc",
-              "value": 19711
+              "value": 19709
             },
             {
               "name": "PODD",
               "description": "Insulet Corp",
-              "value": 9636
+              "value": 9937
             }
           ]
         },
@@ -1695,22 +1695,22 @@
             {
               "name": "MCK",
               "description": "Mckesson Corp",
-              "value": 119680
+              "value": 119023
             },
             {
               "name": "COR",
               "description": "Cencora Inc",
-              "value": 66523
+              "value": 66511
             },
             {
               "name": "CAH",
               "description": "Cardinal Health Inc",
-              "value": 61041
+              "value": 61101
             },
             {
               "name": "HSIC",
               "description": "Henry Schein Inc",
-              "value": 9294
+              "value": 9313
             }
           ]
         },
@@ -1720,42 +1720,42 @@
             {
               "name": "ISRG",
               "description": "Intuitive Surgical Inc",
-              "value": 141143
+              "value": 142200
             },
             {
               "name": "BDX",
               "description": "Becton Dickinson & Co",
-              "value": 56278
+              "value": 56200
             },
             {
               "name": "RMD",
               "description": "Resmed Inc",
-              "value": 33395
+              "value": 33350
             },
             {
               "name": "WST",
               "description": "West Pharmaceutical Services Inc",
-              "value": 26580
+              "value": 26117
             },
             {
               "name": "SOLV",
               "description": "Solventum Corp",
-              "value": 14744
+              "value": 14703
             },
             {
               "name": "BAX",
               "description": "Baxter International Inc",
-              "value": 13198
+              "value": 13192
             },
             {
               "name": "COO",
               "description": "Cooper Companies Inc",
-              "value": 11020
+              "value": 10839
             },
             {
               "name": "ALGN",
               "description": "Align Technology Inc",
-              "value": 10038
+              "value": 10016
             }
           ]
         }
@@ -1770,67 +1770,67 @@
             {
               "name": "GE",
               "description": "GE Aerospace",
-              "value": 330879
+              "value": 342918
             },
             {
               "name": "RTX",
               "description": "RTX Corp",
-              "value": 265314
+              "value": 265287
             },
             {
               "name": "LMT",
               "description": "Lockheed Martin Corp",
-              "value": 133590
+              "value": 134595
             },
             {
               "name": "BA",
               "description": "Boeing Co",
-              "value": 119280
+              "value": 120611
             },
             {
               "name": "GD",
               "description": "General Dynamics Corp",
-              "value": 97005
+              "value": 97086
             },
             {
               "name": "HWM",
               "description": "Howmet Aerospace Inc",
-              "value": 93426
+              "value": 95804
             },
             {
               "name": "NOC",
               "description": "Northrop Grumman Corp",
-              "value": 77334
+              "value": 77668
             },
             {
               "name": "TDG",
               "description": "Transdigm Group Incorporated",
-              "value": 67475
+              "value": 68340
             },
             {
               "name": "HONA",
               "description": "Honeywell Aerospace Inc",
-              "value": 52779
+              "value": 53575
             },
             {
               "name": "LHX",
               "description": "L3Harris Technologies Inc",
-              "value": 47746
+              "value": 48034
             },
             {
               "name": "AXON",
               "description": "Axon Enterprise Inc",
-              "value": 31863
+              "value": 33763
             },
             {
               "name": "TXT",
               "description": "Textron Inc",
-              "value": 12957
+              "value": 13198
             },
             {
               "name": "HII",
               "description": "Huntington Ingalls Industries Inc",
-              "value": 11550
+              "value": 11710
             }
           ]
         },
@@ -1840,17 +1840,17 @@
             {
               "name": "DAL",
               "description": "Delta Air Lines Inc",
-              "value": 52238
+              "value": 52705
             },
             {
               "name": "UAL",
               "description": "United Airlines Holdings Inc",
-              "value": 34033
+              "value": 34179
             },
             {
               "name": "LUV",
               "description": "Southwest Airlines Co",
-              "value": 20186
+              "value": 20132
             }
           ]
         },
@@ -1860,27 +1860,27 @@
             {
               "name": "TT",
               "description": "Trane Technologies plc",
-              "value": 85339
+              "value": 85325
             },
             {
               "name": "JCI",
               "description": "Johnson Controls International plc",
-              "value": 82107
+              "value": 84334
             },
             {
               "name": "CARR",
               "description": "Carrier Global Corp",
-              "value": 40163
+              "value": 40204
             },
             {
               "name": "MAS",
               "description": "Masco Corp",
-              "value": 14866
+              "value": 14862
             },
             {
               "name": "LII",
               "description": "Lennox International Inc",
-              "value": 11727
+              "value": 11757
             }
           ]
         },
@@ -1890,12 +1890,12 @@
             {
               "name": "MMM",
               "description": "3M Co",
-              "value": 92314
+              "value": 93864
             },
             {
               "name": "HON",
               "description": "Honeywell International Inc",
-              "value": 68530
+              "value": 70171
             }
           ]
         },
@@ -1905,12 +1905,12 @@
             {
               "name": "VRSK",
               "description": "Verisk Analytics Inc",
-              "value": 26537
+              "value": 26283
             },
             {
               "name": "EFX",
               "description": "Equifax Inc",
-              "value": 19592
+              "value": 19468
             }
           ]
         },
@@ -1920,17 +1920,17 @@
             {
               "name": "VRT",
               "description": "Vertiv Holdings Co",
-              "value": 69746
+              "value": 73289
             },
             {
               "name": "BE",
               "description": "Bloom Energy Corp",
-              "value": 56772
+              "value": 62741
             },
             {
               "name": "HUBB",
               "description": "Hubbell Inc",
-              "value": 22213
+              "value": 22614
             }
           ]
         },
@@ -1940,22 +1940,22 @@
             {
               "name": "PWR",
               "description": "Quanta Services Inc",
-              "value": 91312
+              "value": 98318
             },
             {
               "name": "FIX",
               "description": "Comfort Systems USA Inc",
-              "value": 40338
+              "value": 42330
             },
             {
               "name": "EME",
               "description": "Emcor Group Inc",
-              "value": 28600
+              "value": 29831
             },
             {
               "name": "J",
               "description": "Jacobs Solutions Inc",
-              "value": 16519
+              "value": 16773
             }
           ]
         },
@@ -1965,17 +1965,17 @@
             {
               "name": "CAT",
               "description": "Caterpillar Inc",
-              "value": 249220
+              "value": 260664
             },
             {
               "name": "DE",
               "description": "Deere & Co",
-              "value": 162856
+              "value": 165421
             },
             {
               "name": "PCAR",
               "description": "Paccar Inc",
-              "value": 54267
+              "value": 54367
             }
           ]
         },
@@ -1985,17 +1985,17 @@
             {
               "name": "GWW",
               "description": "W.W. Grainger Inc",
-              "value": 65237
+              "value": 65598
             },
             {
               "name": "FAST",
               "description": "Fastenal Co",
-              "value": 58788
+              "value": 59476
             },
             {
               "name": "FERG",
               "description": "Ferguson Enterprises Inc",
-              "value": 45618
+              "value": 46284
             }
           ]
         },
@@ -2005,32 +2005,32 @@
             {
               "name": "UPS",
               "description": "United Parcel Service Inc",
-              "value": 91695
+              "value": 92946
             },
             {
               "name": "FDX",
               "description": "Fedex Corp",
-              "value": 68433
+              "value": 70178
             },
             {
               "name": "EXPD",
               "description": "Expeditors International Of Washington Inc",
-              "value": 25369
+              "value": 25741
             },
             {
               "name": "JBHT",
               "description": "J.B. Hunt Transport Services Inc",
-              "value": 19660
+              "value": 20447
             },
             {
               "name": "FDXF",
               "description": "FedEx Freight Holding Company Inc",
-              "value": 17208
+              "value": 17937
             },
             {
               "name": "CHRW",
               "description": "C.H. Robinson Worldwide Inc",
-              "value": 16025
+              "value": 16892
             }
           ]
         },
@@ -2040,7 +2040,7 @@
             {
               "name": "VLTO",
               "description": "Veralto Corp",
-              "value": 27864
+              "value": 27995
             }
           ]
         },
@@ -2050,22 +2050,22 @@
             {
               "name": "UNP",
               "description": "Union Pacific Corp",
-              "value": 163865
+              "value": 165665
             },
             {
               "name": "CSX",
               "description": "CSX Corp",
-              "value": 86308
+              "value": 87008
             },
             {
               "name": "NSC",
               "description": "Norfolk Southern Corp",
-              "value": 69398
+              "value": 70491
             },
             {
               "name": "WAB",
               "description": "Westinghouse Air Brake Technologies Corp",
-              "value": 46622
+              "value": 47475
             }
           ]
         },
@@ -2075,7 +2075,7 @@
             {
               "name": "URI",
               "description": "United Rentals Inc",
-              "value": 64106
+              "value": 66371
             }
           ]
         },
@@ -2085,7 +2085,7 @@
             {
               "name": "ALLE",
               "description": "Allegion plc",
-              "value": 15145
+              "value": 15185
             }
           ]
         },
@@ -2095,12 +2095,12 @@
             {
               "name": "CTAS",
               "description": "Cintas Corp",
-              "value": 86400
+              "value": 89497
             },
             {
               "name": "CPRT",
               "description": "Copart Inc",
-              "value": 28645
+              "value": 28410
             }
           ]
         },
@@ -2110,87 +2110,87 @@
             {
               "name": "GEV",
               "description": "GE Vernova Inc",
-              "value": 203026
+              "value": 213118
             },
             {
               "name": "ETN",
               "description": "Eaton Corp Plc",
-              "value": 122471
+              "value": 128858
             },
             {
               "name": "PH",
               "description": "Parker-Hannifin Corp",
-              "value": 115036
+              "value": 117105
             },
             {
               "name": "EMR",
               "description": "Emerson Electric Co",
-              "value": 86086
+              "value": 87392
             },
             {
               "name": "ITW",
               "description": "Illinois Tool Works Inc",
-              "value": 76041
+              "value": 77086
             },
             {
               "name": "CMI",
               "description": "Cummins Inc",
-              "value": 58124
+              "value": 59663
             },
             {
               "name": "AME",
               "description": "Ametek Inc",
-              "value": 52938
+              "value": 54268
             },
             {
               "name": "ROK",
               "description": "Rockwell Automation Inc",
-              "value": 41745
+              "value": 42775
             },
             {
               "name": "IR",
               "description": "Ingersoll Rand Inc",
-              "value": 31685
-            },
-            {
-              "name": "OTIS",
-              "description": "Otis Worldwide Corp",
-              "value": 26140
+              "value": 31770
             },
             {
               "name": "DOV",
               "description": "Dover Corp",
-              "value": 25547
+              "value": 26067
+            },
+            {
+              "name": "OTIS",
+              "description": "Otis Worldwide Corp",
+              "value": 26006
             },
             {
               "name": "XYL",
               "description": "Xylem Inc",
-              "value": 20821
+              "value": 21716
             },
             {
               "name": "NDSN",
               "description": "Nordson Corp",
-              "value": 18136
+              "value": 17746
             },
             {
               "name": "IEX",
               "description": "Idex Corp",
-              "value": 16520
+              "value": 16676
             },
             {
               "name": "GNRC",
               "description": "Generac Holdings Inc",
-              "value": 12886
+              "value": 13424
             },
             {
               "name": "PNR",
               "description": "Pentair plc",
-              "value": 10342
+              "value": 10440
             },
             {
               "name": "AOS",
               "description": "A.O. Smith Corp",
-              "value": 8021
+              "value": 8130
             }
           ]
         },
@@ -2200,12 +2200,12 @@
             {
               "name": "SNA",
               "description": "Snap-on Inc",
-              "value": 17288
+              "value": 17498
             },
             {
               "name": "SWK",
               "description": "Stanley Black & Decker Inc",
-              "value": 14370
+              "value": 14523
             }
           ]
         },
@@ -2215,7 +2215,7 @@
             {
               "name": "ODFL",
               "description": "Old Dominion Freight Line Inc",
-              "value": 33465
+              "value": 34549
             }
           ]
         },
@@ -2225,12 +2225,12 @@
             {
               "name": "WM",
               "description": "Waste Management Inc",
-              "value": 93174
+              "value": 93524
             },
             {
               "name": "RSG",
               "description": "Republic Services Inc",
-              "value": 73595
+              "value": 73379
             }
           ]
         }
@@ -2245,12 +2245,12 @@
             {
               "name": "CBRE",
               "description": "CBRE Group Inc",
-              "value": 37823
+              "value": 38762
             },
             {
               "name": "CSGP",
               "description": "Costar Group Inc",
-              "value": 12006
+              "value": 12239
             }
           ]
         },
@@ -2260,7 +2260,7 @@
             {
               "name": "VICI",
               "description": "VICI Properties Inc",
-              "value": 25633
+              "value": 25986
             }
           ]
         },
@@ -2270,22 +2270,22 @@
             {
               "name": "WELL",
               "description": "Welltower Inc",
-              "value": 185721
+              "value": 186667
             },
             {
               "name": "VTR",
               "description": "Ventas Inc",
-              "value": 47707
+              "value": 48425
             },
             {
               "name": "DOC",
               "description": "Healthpeak Properties Inc",
-              "value": 13968
+              "value": 14074
             },
             {
               "name": "ARE",
               "description": "Alexandria Real Estate Equities Inc",
-              "value": 6696
+              "value": 6703
             }
           ]
         },
@@ -2295,7 +2295,7 @@
             {
               "name": "HST",
               "description": "Host Hotels & Resorts Inc",
-              "value": 16218
+              "value": 16451
             }
           ]
         },
@@ -2305,17 +2305,17 @@
             {
               "name": "PLD",
               "description": "Prologis Inc",
-              "value": 121838
+              "value": 125134
             },
             {
               "name": "PSA",
               "description": "Public Storage",
-              "value": 60358
+              "value": 60406
             },
             {
               "name": "EXR",
               "description": "Extra Space Storage Inc",
-              "value": 33829
+              "value": 33855
             }
           ]
         },
@@ -2325,7 +2325,7 @@
             {
               "name": "BXP",
               "description": "BXP Inc",
-              "value": 10864
+              "value": 11155
             }
           ]
         },
@@ -2335,32 +2335,32 @@
             {
               "name": "VMRK",
               "description": "Vivmark Residential",
-              "value": 51144
+              "value": 51338
             },
             {
               "name": "ESS",
               "description": "Essex Property Trust Inc",
-              "value": 18030
+              "value": 17998
             },
             {
               "name": "INVH",
               "description": "Invitation Homes Inc",
-              "value": 15614
+              "value": 15631
             },
             {
               "name": "MAA",
               "description": "Mid-America Apartment Communities Inc",
-              "value": 13943
+              "value": 14012
             },
             {
               "name": "CPT",
               "description": "Camden Property Trust",
-              "value": 13043
+              "value": 13145
             },
             {
               "name": "UDR",
               "description": "UDR Inc",
-              "value": 11744
+              "value": 11788
             }
           ]
         },
@@ -2370,27 +2370,27 @@
             {
               "name": "SPG",
               "description": "Simon Property Group Inc",
-              "value": 70553
+              "value": 71569
             },
             {
               "name": "O",
               "description": "Realty Income Corp",
-              "value": 55139
+              "value": 55747
             },
             {
               "name": "KIM",
               "description": "Kimco Realty Corp",
-              "value": 16167
+              "value": 16293
             },
             {
               "name": "REG",
               "description": "Regency Centers Corp",
-              "value": 13315
+              "value": 13370
             },
             {
               "name": "FRT",
               "description": "Federal Realty Investment Trust",
-              "value": 9326
+              "value": 9427
             }
           ]
         },
@@ -2400,37 +2400,37 @@
             {
               "name": "EQIX",
               "description": "Equinix Inc",
-              "value": 102394
+              "value": 103893
             },
             {
               "name": "AMT",
               "description": "American Tower Corp",
-              "value": 90717
+              "value": 90958
             },
             {
               "name": "DLR",
               "description": "Digital Realty Trust Inc",
-              "value": 63472
+              "value": 65125
             },
             {
               "name": "CCI",
               "description": "Crown Castle Inc",
-              "value": 37349
+              "value": 37489
             },
             {
               "name": "IRM",
               "description": "Iron Mountain Inc",
-              "value": 32660
+              "value": 33152
             },
             {
               "name": "SBAC",
               "description": "SBA Communications Corp",
-              "value": 19218
+              "value": 19215
             },
             {
               "name": "WY",
               "description": "Weyerhaeuser Co",
-              "value": 13888
+              "value": 13780
             }
           ]
         }
@@ -2445,32 +2445,32 @@
             {
               "name": "CSCO",
               "description": "Cisco Systems Inc",
-              "value": 473685
+              "value": 493673
             },
             {
               "name": "MSI",
               "description": "Motorola Solutions Inc",
-              "value": 89651
-            },
-            {
-              "name": "HPE",
-              "description": "Hewlett Packard Enterprise Co",
-              "value": 58270
+              "value": 91425
             },
             {
               "name": "LITE",
               "description": "Lumentum Holdings Inc",
-              "value": 57181
+              "value": 63437
+            },
+            {
+              "name": "HPE",
+              "description": "Hewlett Packard Enterprise Co",
+              "value": 61935
             },
             {
               "name": "CIEN",
               "description": "CIENA Corp",
-              "value": 39608
+              "value": 42232
             },
             {
               "name": "ZBRA",
               "description": "Zebra Technologies Corp",
-              "value": 14628
+              "value": 15218
             }
           ]
         },
@@ -2480,42 +2480,42 @@
             {
               "name": "ANET",
               "description": "Arista Networks Inc",
-              "value": 257873
+              "value": 277532
             },
             {
               "name": "DELL",
               "description": "Dell Technologies Inc",
-              "value": 201214
+              "value": 218087
             },
             {
               "name": "STX",
               "description": "Seagate Technology Holdings Plc",
-              "value": 130290
+              "value": 144803
             },
             {
               "name": "WDC",
               "description": "Western Digital Corp",
-              "value": 130190
+              "value": 142254
             },
             {
               "name": "SNDK",
               "description": "Sandisk Corp",
-              "value": 104736
+              "value": 109904
             },
             {
               "name": "P",
               "description": "Everpure Inc",
-              "value": 40542
+              "value": 42503
             },
             {
               "name": "HPQ",
               "description": "HP Inc",
-              "value": 25122
+              "value": 25671
             },
             {
               "name": "SMCI",
               "description": "Super Micro Computer Inc",
-              "value": 15240
+              "value": 16828
             }
           ]
         },
@@ -2525,7 +2525,7 @@
             {
               "name": "AAPL",
               "description": "Apple Inc",
-              "value": 4745775
+              "value": 4777164
             }
           ]
         },
@@ -2535,27 +2535,27 @@
             {
               "name": "APH",
               "description": "Amphenol Corp",
-              "value": 181762
+              "value": 191121
             },
             {
               "name": "GLW",
               "description": "Corning Inc",
-              "value": 90955
+              "value": 96468
             },
             {
               "name": "TEL",
               "description": "TE Connectivity plc",
-              "value": 58535
+              "value": 60048
             },
             {
               "name": "FLEX",
               "description": "Flex Ltd",
-              "value": 30115
+              "value": 32264
             },
             {
               "name": "JBL",
               "description": "Jabil Inc",
-              "value": 29501
+              "value": 31614
             }
           ]
         },
@@ -2565,52 +2565,52 @@
             {
               "name": "IBM",
               "description": "International Business Machines Corp",
-              "value": 253075
+              "value": 255958
             },
             {
               "name": "ACN",
               "description": "Accenture plc",
-              "value": 130382
+              "value": 126297
             },
             {
               "name": "CTSH",
               "description": "Cognizant Technology Solutions Corp",
-              "value": 25794
+              "value": 25990
             },
             {
               "name": "FISV",
               "description": "Fiserv Inc",
-              "value": 25070
+              "value": 25985
             },
             {
               "name": "CDW",
               "description": "CDW Corp",
-              "value": 21693
+              "value": 22503
             },
             {
               "name": "BR",
               "description": "Broadridge Financial Solutions Inc",
-              "value": 21620
+              "value": 21601
             },
             {
               "name": "LDOS",
               "description": "Leidos Holdings Inc",
-              "value": 16275
+              "value": 16438
             },
             {
               "name": "FIS",
               "description": "Fidelity National Information Services Inc",
-              "value": 11846
+              "value": 12361
             },
             {
               "name": "IT",
               "description": "Gartner Inc",
-              "value": 10887
+              "value": 10675
             },
             {
               "name": "JKHY",
               "description": "Jack Henry & Associates Inc",
-              "value": 10335
+              "value": 10407
             }
           ]
         },
@@ -2618,34 +2618,34 @@
           "name": "Scientific & Technical Instruments",
           "children": [
             {
+              "name": "COHR",
+              "description": "Coherent Corp",
+              "value": 56600
+            },
+            {
               "name": "KEYS",
               "description": "Keysight Technologies Inc",
-              "value": 53488
+              "value": 56166
             },
             {
               "name": "GRMN",
               "description": "Garmin Ltd",
-              "value": 52646
-            },
-            {
-              "name": "COHR",
-              "description": "Coherent Corp",
-              "value": 51008
+              "value": 52637
             },
             {
               "name": "TDY",
               "description": "Teledyne Technologies Inc",
-              "value": 29654
+              "value": 30315
             },
             {
               "name": "FTV",
               "description": "Fortive Corp",
-              "value": 18680
+              "value": 18939
             },
             {
               "name": "TRMB",
               "description": "Trimble Inc",
-              "value": 12718
+              "value": 12926
             }
           ]
         },
@@ -2655,27 +2655,27 @@
             {
               "name": "AMAT",
               "description": "Applied Materials Inc",
-              "value": 239995
+              "value": 257052
             },
             {
               "name": "LRCX",
               "description": "Lam Research Corp",
-              "value": 230934
+              "value": 249397
             },
             {
               "name": "KLAC",
               "description": "KLA Corp",
-              "value": 183600
+              "value": 197138
             },
             {
               "name": "TER",
               "description": "Teradyne Inc",
-              "value": 37109
+              "value": 39843
             },
             {
               "name": "Q",
               "description": "Qnity Electronics Inc",
-              "value": 23018
+              "value": 24293
             }
           ]
         },
@@ -2685,72 +2685,72 @@
             {
               "name": "NVDA",
               "description": "NVIDIA Corp",
-              "value": 2958720
+              "value": 3306480
             },
             {
               "name": "AVGO",
               "description": "Broadcom Inc",
-              "value": 1721753
+              "value": 1857181
             },
             {
               "name": "MU",
               "description": "Micron Technology Inc",
-              "value": 1027040
+              "value": 1101360
             },
             {
               "name": "AMD",
               "description": "Advanced Micro Devices Inc",
-              "value": 745338
+              "value": 831819
             },
             {
               "name": "INTC",
               "description": "Intel Corp",
-              "value": 285150
+              "value": 311406
             },
             {
               "name": "TXN",
               "description": "Texas Instruments Inc",
-              "value": 249697
+              "value": 265798
             },
             {
               "name": "QCOM",
               "description": "Qualcomm Inc",
-              "value": 168215
+              "value": 179771
             },
             {
               "name": "ADI",
               "description": "Analog Devices Inc",
-              "value": 163743
+              "value": 175144
             },
             {
               "name": "MRVL",
               "description": "Marvell Technology Inc",
-              "value": 139766
+              "value": 155165
             },
             {
               "name": "MPWR",
               "description": "Monolithic Power System Inc",
-              "value": 67430
+              "value": 75101
             },
             {
               "name": "NXPI",
               "description": "NXP Semiconductors NV",
-              "value": 63684
+              "value": 68750
             },
             {
               "name": "MCHP",
               "description": "Microchip Technology Inc",
-              "value": 32272
+              "value": 34613
             },
             {
               "name": "ON",
               "description": "ON Semiconductor Corp",
-              "value": 25167
+              "value": 27561
             },
             {
               "name": "SWKS",
               "description": "Skyworks Solutions Inc",
-              "value": 18535
+              "value": 18481
             }
           ]
         },
@@ -2760,77 +2760,77 @@
             {
               "name": "CRM",
               "description": "Salesforce Inc",
-              "value": 124789
+              "value": 126755
             },
             {
               "name": "ADP",
               "description": "Automatic Data Processing Inc",
-              "value": 120358
+              "value": 120998
             },
             {
               "name": "UBER",
               "description": "Uber Technologies Inc",
-              "value": 119043
+              "value": 120329
             },
             {
               "name": "CDNS",
               "description": "Cadence Design Systems Inc",
-              "value": 84297
+              "value": 88394
             },
             {
               "name": "NOW",
               "description": "ServiceNow Inc",
-              "value": 78795
+              "value": 82147
             },
             {
               "name": "ADBE",
               "description": "Adobe Inc",
-              "value": 78338
-            },
-            {
-              "name": "INTU",
-              "description": "Intuit Inc",
-              "value": 71108
+              "value": 78794
             },
             {
               "name": "DDOG",
               "description": "Datadog Inc",
-              "value": 67277
+              "value": 72668
+            },
+            {
+              "name": "INTU",
+              "description": "Intuit Inc",
+              "value": 72196
             },
             {
               "name": "ADSK",
               "description": "Autodesk Inc",
-              "value": 45096
+              "value": 45454
             },
             {
               "name": "ROP",
               "description": "Roper Technologies Inc",
-              "value": 44106
+              "value": 44113
             },
             {
               "name": "WDAY",
               "description": "Workday Inc",
-              "value": 38154
+              "value": 38673
             },
             {
               "name": "PAYX",
               "description": "Paychex Inc",
-              "value": 38136
+              "value": 38389
             },
             {
               "name": "PTC",
               "description": "PTC Inc",
-              "value": 21422
+              "value": 21444
             },
             {
               "name": "TYL",
               "description": "Tyler Technologies Inc",
-              "value": 16022
+              "value": 15904
             },
             {
               "name": "FICO",
               "description": "Fair Isaac Corp",
-              "value": 14069
+              "value": 13537
             }
           ]
         },
@@ -2840,92 +2840,92 @@
             {
               "name": "MSFT",
               "description": "Microsoft Corp",
-              "value": 3136008
+              "value": 3261585
             },
             {
               "name": "PLTR",
               "description": "Palantir Technologies Inc",
-              "value": 440842
+              "value": 469370
             },
             {
               "name": "PANW",
               "description": "Palo Alto Networks Inc",
-              "value": 373777
+              "value": 382578
             },
             {
               "name": "ORCL",
               "description": "Oracle Corp",
-              "value": 357483
+              "value": 376765
             },
             {
               "name": "CRWD",
               "description": "Crowdstrike Holdings Inc",
-              "value": 242324
+              "value": 248477
             },
             {
               "name": "FTNT",
               "description": "Fortinet Inc",
-              "value": 127935
+              "value": 131866
             },
             {
               "name": "SNPS",
               "description": "Synopsys Inc",
-              "value": 85950
+              "value": 90370
             },
             {
               "name": "XYZ",
               "description": "Block Inc",
-              "value": 43985
-            },
-            {
-              "name": "OKTA",
-              "description": "Okta Inc",
-              "value": 36662
+              "value": 44457
             },
             {
               "name": "NTAP",
               "description": "Netapp Inc",
-              "value": 34715
+              "value": 37280
             },
             {
-              "name": "VRSN",
-              "description": "Verisign Inc",
-              "value": 29397
+              "name": "OKTA",
+              "description": "Okta Inc",
+              "value": 37227
             },
             {
               "name": "CPAY",
               "description": "Corpay Inc",
-              "value": 28789
+              "value": 29588
+            },
+            {
+              "name": "VRSN",
+              "description": "Verisign Inc",
+              "value": 29057
             },
             {
               "name": "TWLO",
               "description": "Twilio Inc",
-              "value": 27714
+              "value": 27416
             },
             {
               "name": "FFIV",
               "description": "F5 Inc",
-              "value": 24878
+              "value": 25157
             },
             {
               "name": "GPN",
               "description": "Global Payments Inc",
-              "value": 22505
+              "value": 22674
             },
             {
               "name": "GEN",
               "description": "Gen Digital Inc",
-              "value": 18018
+              "value": 18303
             },
             {
               "name": "AKAM",
               "description": "Akamai Technologies Inc",
-              "value": 15916
+              "value": 16214
             },
             {
               "name": "GDDY",
               "description": "Godaddy Inc",
-              "value": 12323
+              "value": 11986
             }
           ]
         },
@@ -2935,7 +2935,7 @@
             {
               "name": "FSLR",
               "description": "First Solar Inc",
-              "value": 15105
+              "value": 15930
             }
           ]
         }
@@ -2950,7 +2950,7 @@
             {
               "name": "SRE",
               "description": "Sempra",
-              "value": 50599
+              "value": 51488
             }
           ]
         },
@@ -2960,17 +2960,17 @@
             {
               "name": "CEG",
               "description": "Constellation Energy Corp",
-              "value": 88605
+              "value": 94242
             },
             {
               "name": "VST",
               "description": "Vistra Corp",
-              "value": 44213
+              "value": 45988
             },
             {
               "name": "NRG",
               "description": "NRG Energy Inc",
-              "value": 21800
+              "value": 22285
             }
           ]
         },
@@ -2980,117 +2980,117 @@
             {
               "name": "NEE",
               "description": "NextEra Energy Inc",
-              "value": 167973
+              "value": 170574
             },
             {
               "name": "SO",
               "description": "Southern Company",
-              "value": 105645
+              "value": 106763
             },
             {
               "name": "DUK",
               "description": "Duke Energy Corp",
-              "value": 96621
+              "value": 97682
             },
             {
               "name": "AEP",
               "description": "American Electric Power Company Inc",
-              "value": 66176
+              "value": 67271
             },
             {
               "name": "D",
               "description": "Dominion Energy Inc",
-              "value": 55773
+              "value": 56802
             },
             {
               "name": "XEL",
               "description": "Xcel Energy Inc",
-              "value": 49232
+              "value": 49784
             },
             {
               "name": "ETR",
               "description": "Entergy Corp",
-              "value": 48294
+              "value": 49508
             },
             {
               "name": "EXC",
               "description": "Exelon Corp",
-              "value": 44283
+              "value": 44790
             },
             {
               "name": "ED",
               "description": "Consolidated Edison Inc",
-              "value": 42135
+              "value": 42257
             },
             {
               "name": "WEC",
               "description": "WEC Energy Group Inc",
-              "value": 37170
+              "value": 37558
             },
             {
               "name": "PEG",
               "description": "Public Service Enterprise Group Inc",
-              "value": 35828
+              "value": 36257
             },
             {
               "name": "PCG",
               "description": "PG&E Corp",
-              "value": 31781
+              "value": 32464
             },
             {
               "name": "AEE",
               "description": "Ameren Corp",
-              "value": 29029
+              "value": 29566
             },
             {
               "name": "DTE",
               "description": "DTE Energy Co",
-              "value": 27519
-            },
-            {
-              "name": "ES",
-              "description": "Eversource Energy",
-              "value": 25826
+              "value": 27867
             },
             {
               "name": "CNP",
               "description": "Centerpoint Energy Inc",
-              "value": 25680
+              "value": 26104
+            },
+            {
+              "name": "ES",
+              "description": "Eversource Energy",
+              "value": 26030
             },
             {
               "name": "FE",
               "description": "Firstenergy Corp",
-              "value": 25581
+              "value": 25760
             },
             {
               "name": "PPL",
               "description": "PPL Corp",
-              "value": 24412
+              "value": 24690
             },
             {
               "name": "EIX",
               "description": "Edison International",
-              "value": 24065
+              "value": 24369
             },
             {
               "name": "CMS",
               "description": "CMS Energy Corp",
-              "value": 21292
+              "value": 21555
             },
             {
               "name": "EVRG",
               "description": "Evergy Inc",
-              "value": 18910
+              "value": 19222
             },
             {
               "name": "LNT",
               "description": "Alliant Energy Corp",
-              "value": 17860
+              "value": 18023
             },
             {
               "name": "PNW",
               "description": "Pinnacle West Capital Corp",
-              "value": 11964
+              "value": 11970
             }
           ]
         },
@@ -3100,12 +3100,12 @@
             {
               "name": "ATO",
               "description": "Atmos Energy Corp",
-              "value": 27387
+              "value": 27697
             },
             {
               "name": "NI",
               "description": "NiSource Inc",
-              "value": 20002
+              "value": 20410
             }
           ]
         },
@@ -3115,7 +3115,7 @@
             {
               "name": "AWK",
               "description": "American Water Works Co Inc",
-              "value": 30457
+              "value": 30578
             }
           ]
         }
@@ -3123,5 +3123,5 @@
     }
   ],
   "duplicateTickers": 3,
-  "hash": "F94364A2ECE8D982FBE574B5AF82EE48339F6159F86A6CCD8B7BA89837E9AD75"
+  "hash": "AA3D5DAE4DE014FD87D351D668D6EDA9415A2EE55B53B4FA484972AD40D30A7A"
 }
