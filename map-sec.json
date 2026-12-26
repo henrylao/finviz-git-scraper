@@ -195,12 +195,12 @@
             {
               "name": "FOXA",
               "description": "Fox Corp",
-              "value": 40244
+              "value": 40227
             },
             {
               "name": "NWSA",
               "description": "News Corp",
-              "value": 15061
+              "value": 15069
             }
           ]
         },
@@ -210,7 +210,7 @@
             {
               "name": "GOOGL",
               "description": "Alphabet Inc",
-              "value": 3558312
+              "value": 3559734
             },
             {
               "name": "META",
@@ -505,7 +505,7 @@
             {
               "name": "LEN",
               "description": "Lennar Corp",
-              "value": 14955
+              "value": 14951
             },
             {
               "name": "NVR",
@@ -680,7 +680,7 @@
             {
               "name": "BF-B",
               "description": "Brown-Forman Corp",
-              "value": 12886
+              "value": 12900
             }
           ]
         },
@@ -755,7 +755,7 @@
             {
               "name": "SYY",
               "description": "Sysco Holdings Corp",
-              "value": 38683
+              "value": 38694
             }
           ]
         },
@@ -825,7 +825,7 @@
             {
               "name": "MKC",
               "description": "McCormick & Co Inc",
-              "value": 12937
+              "value": 12942
             },
             {
               "name": "HRL",
@@ -1185,7 +1185,7 @@
             {
               "name": "MA",
               "description": "Mastercard Incorporated",
-              "value": 597183
+              "value": 597182
             },
             {
               "name": "AXP",
@@ -1265,7 +1265,7 @@
             {
               "name": "BRK-B",
               "description": "Berkshire Hathaway Inc",
-              "value": 1249335
+              "value": 1248993
             },
             {
               "name": "AIG",
@@ -1800,7 +1800,7 @@
             {
               "name": "HWM",
               "description": "Howmet Aerospace Inc",
-              "value": 99351
+              "value": 99352
             },
             {
               "name": "NOC",
@@ -2150,7 +2150,7 @@
             {
               "name": "ROK",
               "description": "Rockwell Automation Inc",
-              "value": 44379
+              "value": 44376
             },
             {
               "name": "IR",
@@ -2400,7 +2400,7 @@
             {
               "name": "EQIX",
               "description": "Equinix Inc",
-              "value": 106211
+              "value": 106210
             },
             {
               "name": "AMT",
@@ -3123,5 +3123,5 @@
     }
   ],
   "duplicateTickers": 3,
-  "hash": "F56C449E927D71EE049248CF7E0D84292229DA8A3202DA9B7D6EAE3CA1F35F92"
+  "hash": "24DF31DFCDEFCB1E4B0ABC788F43CDD9430BE2080BA9030D6E2DEFC407952DBD"
 }
