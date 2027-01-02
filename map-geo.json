@@ -10,7 +10,7 @@
             {
               "name": "YPF",
               "description": "YPF ADR",
-              "value": 14952
+              "value": 14956
             },
             {
               "name": "GGAL",
@@ -20,42 +20,42 @@
             {
               "name": "TEO",
               "description": "Telecom Argentina SA ADR",
-              "value": 4804
+              "value": 4817
             },
             {
               "name": "PAM",
               "description": "Pampa Energia SA ADR",
-              "value": 3812
+              "value": 3811
             },
             {
               "name": "BMA",
               "description": "Banco Macro SA ADR",
-              "value": 3671
+              "value": 3669
             },
             {
               "name": "BBAR",
               "description": "BBVA Argentina ADR",
-              "value": 2020
+              "value": 2018
             },
             {
               "name": "CEPU",
               "description": "Central Puerto ADR",
-              "value": 1835
+              "value": 1838
             },
             {
               "name": "TGS",
               "description": "Transportadora de Gas del Sur ADR",
-              "value": 1656
+              "value": 1655
             },
             {
               "name": "LOMA",
               "description": "Loma Negra Compania Industrial Argentina Sociedad Anonima ADR",
-              "value": 1131
+              "value": 1132
             },
             {
               "name": "IRS",
               "description": "Irsa Inversiones Y Representaciones SA ADR",
-              "value": 979
+              "value": 977
             },
             {
               "name": "EDN",
@@ -70,7 +70,7 @@
             {
               "name": "SUPV",
               "description": "Grupo Supervielle SA ADR",
-              "value": 413
+              "value": 412
             }
           ]
         },
@@ -85,12 +85,12 @@
             {
               "name": "WDS",
               "description": "Woodside Energy Group Ltd ADR",
-              "value": 41201
+              "value": 41172
             },
             {
               "name": "IREN",
               "description": "IREN Ltd",
-              "value": 5534
+              "value": 5540
             },
             {
               "name": "TLX",
@@ -145,12 +145,12 @@
             {
               "name": "BUD",
               "description": "Anheuser-Busch InBev SA/NV ADR",
-              "value": 128853
+              "value": 128835
             },
             {
               "name": "CMBT",
               "description": "CMB.Tech NV",
-              "value": 6327
+              "value": 6332
             },
             {
               "name": "LKFT",
@@ -160,7 +160,7 @@
             {
               "name": "TTAM",
               "description": "Titan America SA",
-              "value": 1742
+              "value": 1744
             },
             {
               "name": "MTLS",
@@ -180,12 +180,12 @@
             {
               "name": "PBR",
               "description": "Petroleo Brasileiro SA Petrobras ADR",
-              "value": 99868
+              "value": 99837
             },
             {
               "name": "ITUB",
               "description": "Itau Unibanco Holding SA ADR",
-              "value": 79998
+              "value": 79882
             },
             {
               "name": "NU",
@@ -200,17 +200,17 @@
             {
               "name": "VALE",
               "description": "Vale SA ADR",
-              "value": 38586
+              "value": 38565
             },
             {
               "name": "BBD",
               "description": "Banco Bradesco SA ADR",
-              "value": 25472
+              "value": 25525
             },
             {
               "name": "VIV",
               "description": "Telefonica Brasil SA ADR",
-              "value": 19755
+              "value": 19763
             },
             {
               "name": "BSBR",
@@ -225,12 +225,12 @@
             {
               "name": "EMBJ",
               "description": "Embraer SA ADR",
-              "value": 14219
+              "value": 14215
             },
             {
               "name": "SUZ",
               "description": "Suzano SA ADR",
-              "value": 10468
+              "value": 10456
             },
             {
               "name": "TIMB",
@@ -250,22 +250,22 @@
             {
               "name": "ELPC",
               "description": "Cia Paranaense De Energia Copel ADR",
-              "value": 7871
+              "value": 7863
             },
             {
               "name": "CIG",
               "description": "Cia Energetica DE Minas Gerais - Cemig ADR",
-              "value": 6429
+              "value": 6394
             },
             {
               "name": "UGP",
               "description": "Ultrapar Participacoes SA ADR",
-              "value": 6257
+              "value": 6246
             },
             {
               "name": "PAGS",
               "description": "PagSeguro Digital Ltd",
-              "value": 2105
+              "value": 2104
             },
             {
               "name": "STNE",
@@ -275,7 +275,7 @@
             {
               "name": "INTR",
               "description": "Inter & Co Inc",
-              "value": 1725
+              "value": 1720
             },
             {
               "name": "AFYA",
@@ -285,7 +285,7 @@
             {
               "name": "IMC",
               "description": "IMC Rare Earths Ltd",
-              "value": 1110
+              "value": 1120
             },
             {
               "name": "AGBK",
@@ -295,12 +295,12 @@
             {
               "name": "AZUL",
               "description": "Azul SA ADR",
-              "value": 784
+              "value": 782
             },
             {
               "name": "SID",
               "description": "Companhia Siderurgica Nacional ADR",
-              "value": 730
+              "value": 729
             },
             {
               "name": "PICS",
@@ -320,12 +320,12 @@
             {
               "name": "CINT",
               "description": "CI&T Inc",
-              "value": 366
+              "value": 371
             },
             {
               "name": "LND",
               "description": "Brasilagro Companhia Brasileira De Propriedade Agricola ADR",
-              "value": 259
+              "value": 261
             },
             {
               "name": "BRBI",
@@ -340,12 +340,12 @@
             {
               "name": "RY",
               "description": "Royal Bank Of Canada",
-              "value": 250553
+              "value": 250498
             },
             {
               "name": "SHOP",
               "description": "Shopify Inc",
-              "value": 226580
+              "value": 226516
             },
             {
               "name": "TD",
@@ -355,7 +355,7 @@
             {
               "name": "ENB",
               "description": "Enbridge Inc",
-              "value": 109895
+              "value": 109884
             },
             {
               "name": "BMO",
@@ -365,12 +365,12 @@
             {
               "name": "BNS",
               "description": "Bank Of Nova Scotia",
-              "value": 97466
+              "value": 97453
             },
             {
               "name": "CNQ",
               "description": "Canadian Natural Resources Ltd",
-              "value": 94227
+              "value": 94206
             },
             {
               "name": "CM",
@@ -385,37 +385,37 @@
             {
               "name": "CP",
               "description": "Canadian Pacific Kansas City Limited",
-              "value": 80551
+              "value": 80546
             },
             {
               "name": "SU",
               "description": "Suncor Energy Inc",
-              "value": 78847
+              "value": 78836
             },
             {
               "name": "CNI",
               "description": "Canadian National Railway Co",
-              "value": 74267
+              "value": 74273
             },
             {
               "name": "TRP",
               "description": "TC Energy Corp",
-              "value": 71477
+              "value": 71456
             },
             {
               "name": "MFC",
               "description": "Manulife Financial Corp",
-              "value": 67375
+              "value": 67367
             },
             {
               "name": "WPM",
               "description": "Wheaton Precious Metals Corp",
-              "value": 60353
+              "value": 60330
             },
             {
               "name": "IMO",
               "description": "Imperial Oil Ltd",
-              "value": 56249
+              "value": 56292
             },
             {
               "name": "B",
@@ -425,12 +425,12 @@
             {
               "name": "CVE",
               "description": "Cenovus Energy Inc",
-              "value": 48493
+              "value": 48474
             },
             {
               "name": "FNV",
               "description": "Franco-Nevada Corp",
-              "value": 48391
+              "value": 48397
             },
             {
               "name": "TRI",
@@ -440,27 +440,27 @@
             {
               "name": "WCN",
               "description": "Waste Connections Inc",
-              "value": 43496
+              "value": 43501
             },
             {
               "name": "BIP",
               "description": "Brookfield Infrastructure Partners Inc",
-              "value": 40208
+              "value": 40192
             },
             {
               "name": "SLF",
               "description": "Sun Life Financial Inc",
-              "value": 38208
+              "value": 38197
             },
             {
               "name": "NTR",
               "description": "Nutrien Ltd",
-              "value": 31392
+              "value": 31387
             },
             {
               "name": "PBA",
               "description": "Pembina Pipeline Corp",
-              "value": 30679
+              "value": 30667
             },
             {
               "name": "FTS",
@@ -470,27 +470,27 @@
             {
               "name": "CCJ",
               "description": "Cameco Corp",
-              "value": 28514
+              "value": 28519
             },
             {
               "name": "CLS",
               "description": "Celestica Inc",
-              "value": 28449
+              "value": 28431
             },
             {
               "name": "TECK",
               "description": "Teck Resources Ltd",
-              "value": 23725
+              "value": 23730
             },
             {
               "name": "RCI",
               "description": "Rogers Communications Inc",
-              "value": 21128
+              "value": 21123
             },
             {
               "name": "KGC",
               "description": "Kinross Gold Corp",
-              "value": 20975
+              "value": 21004
             },
             {
               "name": "BCE",
@@ -500,12 +500,12 @@
             {
               "name": "GIB",
               "description": "CGI Inc",
-              "value": 17635
+              "value": 17627
             },
             {
               "name": "TU",
               "description": "Telus Corp",
-              "value": 15920
+              "value": 15904
             },
             {
               "name": "EMA",
@@ -515,7 +515,7 @@
             {
               "name": "MGA",
               "description": "Magna International Inc",
-              "value": 15725
+              "value": 15722
             },
             {
               "name": "PAAS",
@@ -525,12 +525,12 @@
             {
               "name": "PHYS",
               "description": "Sprott Physical Gold Trust",
-              "value": 12890
+              "value": 12885
             },
             {
               "name": "AGI",
               "description": "Alamos Gold Inc",
-              "value": 11139
+              "value": 11145
             },
             {
               "name": "LULU",
@@ -540,12 +540,12 @@
             {
               "name": "EQX",
               "description": "Equinox Gold Corp",
-              "value": 10515
+              "value": 10521
             },
             {
               "name": "STN",
               "description": "Stantec Inc",
-              "value": 10036
+              "value": 10031
             },
             {
               "name": "CAE",
@@ -555,27 +555,27 @@
             {
               "name": "IAG",
               "description": "Iamgold Corp",
-              "value": 9175
+              "value": 9180
             },
             {
               "name": "BB",
               "description": "BlackBerry Ltd",
-              "value": 8439
+              "value": 8445
             },
             {
               "name": "HBM",
               "description": "Hudbay Minerals Inc",
-              "value": 8026
+              "value": 8030
             },
             {
               "name": "PSLV",
               "description": "Sprott Physical Silver Trust",
-              "value": 7862
+              "value": 7856
             },
             {
               "name": "SOBO",
               "description": "South Bow Corp",
-              "value": 7660
+              "value": 7662
             },
             {
               "name": "DSGX",
@@ -585,17 +585,17 @@
             {
               "name": "TFII",
               "description": "TFI International Inc",
-              "value": 7594
+              "value": 7593
             },
             {
               "name": "EGO",
               "description": "Eldorado Gold Corp",
-              "value": 6960
+              "value": 6965
             },
             {
               "name": "BLCO",
               "description": "Bausch + Lomb Corp",
-              "value": 6891
+              "value": 6893
             },
             {
               "name": "FSV",
@@ -605,12 +605,17 @@
             {
               "name": "GIL",
               "description": "Gildan Activewear Inc",
-              "value": 6295
+              "value": 6289
             },
             {
               "name": "OR",
               "description": "OR Royalties Inc",
-              "value": 6203
+              "value": 6204
+            },
+            {
+              "name": "BTG",
+              "description": "B2gold Corp",
+              "value": 6165
             },
             {
               "name": "TFPM",
@@ -618,19 +623,14 @@
               "value": 6160
             },
             {
-              "name": "BTG",
-              "description": "B2gold Corp",
-              "value": 6158
-            },
-            {
               "name": "CEF",
               "description": "Sprott Physical Gold and Silver Trust",
-              "value": 5604
+              "value": 5587
             },
             {
               "name": "OGC",
               "description": "OceanaGold Corp",
-              "value": 5447
+              "value": 5452
             },
             {
               "name": "OTEX",
@@ -640,12 +640,12 @@
             {
               "name": "AG",
               "description": "First Majestic Silver Corp",
-              "value": 5251
+              "value": 5256
             },
             {
               "name": "MDA",
               "description": "MDA Space Ltd",
-              "value": 5224
+              "value": 5222
             },
             {
               "name": "XENE",
@@ -655,12 +655,12 @@
             {
               "name": "NXE",
               "description": "NexGen Energy Ltd",
-              "value": 4913
+              "value": 4919
             },
             {
               "name": "TAC",
               "description": "Transalta Corp",
-              "value": 4866
+              "value": 4865
             },
             {
               "name": "CIGI",
@@ -675,12 +675,12 @@
             {
               "name": "WFG",
               "description": "West Fraser Timber Co Ltd",
-              "value": 4654
+              "value": 4651
             },
             {
               "name": "AQN",
               "description": "Algonquin Power & Utilities Corp",
-              "value": 4568
+              "value": 4576
             },
             {
               "name": "DOO",
@@ -690,12 +690,12 @@
             {
               "name": "TXR",
               "description": "Torex Resources Inc",
-              "value": 4065
+              "value": 4074
             },
             {
               "name": "LION",
               "description": "Lionsgate Studios Corp",
-              "value": 3915
+              "value": 3914
             },
             {
               "name": "ABCL",
@@ -705,12 +705,12 @@
             {
               "name": "CGAU",
               "description": "Centerra Gold Inc",
-              "value": 3549
+              "value": 3548
             },
             {
               "name": "SKE",
               "description": "Skeena Resources Ltd",
-              "value": 3404
+              "value": 3405
             },
             {
               "name": "BHC",
@@ -735,27 +735,27 @@
             {
               "name": "IMAX",
               "description": "Imax Corp",
-              "value": 2688
+              "value": 2686
             },
             {
               "name": "BTE",
               "description": "Baytex Energy Corp",
-              "value": 2660
+              "value": 2654
             },
             {
               "name": "ARIS",
               "description": "Aris Mining Corp",
-              "value": 2614
+              "value": 2615
             },
             {
               "name": "SII",
               "description": "Sprott Inc",
-              "value": 2445
+              "value": 2443
             },
             {
               "name": "EXK",
               "description": "Endeavour Silver Corp",
-              "value": 2342
+              "value": 2343
             },
             {
               "name": "SA",
@@ -765,7 +765,7 @@
             {
               "name": "FSM",
               "description": "Fortuna Mining Corp",
-              "value": 2322
+              "value": 2323
             },
             {
               "name": "BGSI",
@@ -780,7 +780,7 @@
             {
               "name": "ERO",
               "description": "Ero Copper Corp",
-              "value": 2009
+              "value": 2008
             },
             {
               "name": "AUPH",
@@ -790,22 +790,22 @@
             {
               "name": "GFR",
               "description": "Greenfire Resources Ltd",
-              "value": 1830
+              "value": 1825
             },
             {
               "name": "DNN",
               "description": "Denison Mines Corp",
-              "value": 1734
+              "value": 1729
             },
             {
               "name": "ATS",
               "description": "ATS Corp",
-              "value": 1725
+              "value": 1723
             },
             {
               "name": "VET",
               "description": "Vermilion Energy Inc",
-              "value": 1563
+              "value": 1562
             },
             {
               "name": "SVM",
@@ -820,12 +820,12 @@
             {
               "name": "LSPD",
               "description": "Lightspeed Commerce Inc",
-              "value": 1202
+              "value": 1203
             },
             {
               "name": "VZLA",
               "description": "Vizsla Silver Corp",
-              "value": 1060
+              "value": 1062
             },
             {
               "name": "CRON",
@@ -865,7 +865,7 @@
             {
               "name": "HSLV",
               "description": "Highlander Silver Corp",
-              "value": 771
+              "value": 774
             },
             {
               "name": "SCZM",
@@ -875,7 +875,7 @@
             {
               "name": "NEWP",
               "description": "New Pacific Metals Corp",
-              "value": 735
+              "value": 730
             },
             {
               "name": "USAS",
@@ -890,7 +890,7 @@
             {
               "name": "ASM",
               "description": "Avino Silver & Gold Mines Ltd",
-              "value": 633
+              "value": 632
             },
             {
               "name": "POET",
@@ -898,13 +898,13 @@
               "value": 627
             },
             {
-              "name": "MTA",
-              "description": "Metalla Royalty and Streaming Ltd",
+              "name": "HELP",
+              "description": "Helus Pharma Inc",
               "value": 617
             },
             {
-              "name": "HELP",
-              "description": "Helus Pharma Inc",
+              "name": "MTA",
+              "description": "Metalla Royalty and Streaming Ltd",
               "value": 616
             },
             {
@@ -915,12 +915,12 @@
             {
               "name": "MUX",
               "description": "McEwen Inc",
-              "value": 610
+              "value": 611
             },
             {
               "name": "GROY",
               "description": "Gold Royalty Corp",
-              "value": 597
+              "value": 595
             },
             {
               "name": "ASTL",
@@ -938,19 +938,19 @@
               "value": 547
             },
             {
-              "name": "GAU",
-              "description": "Galiano Gold Inc",
-              "value": 503
-            },
-            {
               "name": "NFGC",
               "description": "New Found Gold Corp",
-              "value": 500
+              "value": 502
+            },
+            {
+              "name": "GAU",
+              "description": "Galiano Gold Inc",
+              "value": 501
             },
             {
               "name": "GORO",
               "description": "Goldgroup Mining Inc",
-              "value": 465
+              "value": 462
             },
             {
               "name": "GFUZ",
@@ -965,7 +965,7 @@
             {
               "name": "ISOU",
               "description": "IsoEnergy Ltd",
-              "value": 402
+              "value": 401
             },
             {
               "name": "BLDP",
@@ -975,7 +975,7 @@
             {
               "name": "GTE",
               "description": "Gran Tierra Energy Inc",
-              "value": 361
+              "value": 363
             },
             {
               "name": "OBA",
@@ -985,7 +985,12 @@
             {
               "name": "AUXX",
               "description": "Gold X2 Mining Inc",
-              "value": 321
+              "value": 329
+            },
+            {
+              "name": "QNC",
+              "description": "Quantum eMotion Corp",
+              "value": 302
             },
             {
               "name": "SNDL",
@@ -993,19 +998,14 @@
               "value": 301
             },
             {
-              "name": "QNC",
-              "description": "Quantum eMotion Corp",
-              "value": 301
+              "name": "THM",
+              "description": "International Tower Hill Mines Ltd",
+              "value": 291
             },
             {
               "name": "ITRG",
               "description": "Integra Resources Corp",
               "value": 290
-            },
-            {
-              "name": "THM",
-              "description": "International Tower Hill Mines Ltd",
-              "value": 288
             },
             {
               "name": "CSIQ",
@@ -1020,7 +1020,7 @@
             {
               "name": "WRN",
               "description": "Western Copper & Gold Corp",
-              "value": 266
+              "value": 267
             },
             {
               "name": "TLRY",
@@ -1040,12 +1040,12 @@
             {
               "name": "NMG",
               "description": "Nouveau Monde Graphite Inc",
-              "value": 255
+              "value": 256
             },
             {
               "name": "SLI",
               "description": "Standard Lithium Ltd",
-              "value": 248
+              "value": 249
             },
             {
               "name": "SUMA",
@@ -1060,7 +1060,7 @@
             {
               "name": "TMQ",
               "description": "Trilogy Metals Inc",
-              "value": 229
+              "value": 230
             },
             {
               "name": "AZ",
@@ -1123,19 +1123,19 @@
               "value": 165
             },
             {
-              "name": "MINE",
-              "description": "Mayfair Gold Corp",
-              "value": 154
-            },
-            {
               "name": "CGC",
               "description": "Canopy Growth Corp",
               "value": 152
             },
             {
+              "name": "MINE",
+              "description": "Mayfair Gold Corp",
+              "value": 151
+            },
+            {
               "name": "NAK",
               "description": "Northern Dynasty Minerals Ltd",
-              "value": 147
+              "value": 149
             },
             {
               "name": "BMMX",
@@ -1165,7 +1165,7 @@
             {
               "name": "GUNN",
               "description": "Gunnison Copper Corp ADR",
-              "value": 103
+              "value": 100
             }
           ]
         },
@@ -1175,22 +1175,22 @@
             {
               "name": "BCH",
               "description": "Banco de Chile ADR",
-              "value": 18764
+              "value": 18754
             },
             {
               "name": "BSAC",
               "description": "Banco Santander Chile SA ADR",
-              "value": 14525
+              "value": 14534
             },
             {
               "name": "LTM",
               "description": "LATAM Airlines Group SA ADR",
-              "value": 14416
+              "value": 14410
             },
             {
               "name": "SQM",
               "description": "Sociedad Quimica Y Minera de Chile SA ADR",
-              "value": 13251
+              "value": 13257
             },
             {
               "name": "ENIC",
@@ -1200,17 +1200,17 @@
             {
               "name": "AKO-B",
               "description": "Embotelladora Andina SA ADR",
-              "value": 4242
+              "value": 4091
             },
             {
               "name": "CCU",
               "description": "Compania Cervecerias Unidas SA ADR",
-              "value": 1703
+              "value": 1702
             },
             {
               "name": "TP",
               "description": "Ticketplus Ltd",
-              "value": 122
+              "value": 121
             }
           ]
         },
@@ -1220,12 +1220,12 @@
             {
               "name": "BABA",
               "description": "Alibaba Group Holding Ltd ADR",
-              "value": 203021
+              "value": 203096
             },
             {
               "name": "PDD",
               "description": "PDD Holdings Inc ADR",
-              "value": 122441
+              "value": 122412
             },
             {
               "name": "NTES",
@@ -1250,62 +1250,62 @@
             {
               "name": "YUMC",
               "description": "Yum China Holdings Inc",
-              "value": 18012
+              "value": 18015
             },
             {
               "name": "HTHT",
               "description": "H World Group Limited ADR",
-              "value": 16941
+              "value": 16950
             },
             {
               "name": "ZTO",
               "description": "ZTO Express (Cayman) Inc ADR",
-              "value": 15699
+              "value": 15703
             },
             {
               "name": "TME",
               "description": "Tencent Music Entertainment Group ADR",
-              "value": 15202
+              "value": 15217
             },
             {
               "name": "LI",
               "description": "Li Auto Inc ADR",
-              "value": 9908
+              "value": 9924
             },
             {
               "name": "XPEV",
               "description": "XPeng Inc ADR",
-              "value": 8570
+              "value": 8571
             },
             {
               "name": "YMM",
               "description": "Full Truck Alliance Co Ltd ADR",
-              "value": 8028
+              "value": 8033
             },
             {
               "name": "EDU",
               "description": "New Oriental Education & Technology Group Inc ADR",
-              "value": 6888
+              "value": 6893
             },
             {
               "name": "NIO",
               "description": "NIO Inc ADR",
-              "value": 5884
+              "value": 5896
             },
             {
               "name": "BZ",
               "description": "Kanzhun Ltd ADR",
-              "value": 5536
+              "value": 5531
             },
             {
               "name": "VIPS",
               "description": "Vipshop Holdings Ltd ADR",
-              "value": 5511
+              "value": 5516
             },
             {
               "name": "TAL",
               "description": "TAL Education Group ADR",
-              "value": 5407
+              "value": 5396
             },
             {
               "name": "ATAT",
@@ -1345,7 +1345,7 @@
             {
               "name": "MNSO",
               "description": "MINISO Group Holding Ltd ADR",
-              "value": 2671
+              "value": 2668
             },
             {
               "name": "GDS",
@@ -1355,12 +1355,12 @@
             {
               "name": "DAO",
               "description": "Youdao Inc ADR",
-              "value": 2123
+              "value": 2107
             },
             {
               "name": "RLX",
               "description": "RLX Technology Inc ADR",
-              "value": 2059
+              "value": 2053
             },
             {
               "name": "KC",
@@ -1370,12 +1370,12 @@
             {
               "name": "FOIL",
               "description": "Londian Wason New Energy Tech Inc ADR",
-              "value": 1475
+              "value": 1466
             },
             {
               "name": "AAPG",
               "description": "Ascentage Pharma Group International ADR",
-              "value": 1396
+              "value": 1399
             },
             {
               "name": "WB",
@@ -1400,17 +1400,17 @@
             {
               "name": "AIFU",
               "description": "AIFU Inc",
-              "value": 831
+              "value": 827
             },
             {
               "name": "RERE",
               "description": "ATRenew Inc ADR",
-              "value": 822
+              "value": 821
             },
             {
               "name": "TUYA",
               "description": "Tuya Inc ADR",
-              "value": 792
+              "value": 798
             },
             {
               "name": "QFIN",
@@ -1420,7 +1420,7 @@
             {
               "name": "FINV",
               "description": "FinVolution Group ADR",
-              "value": 670
+              "value": 667
             },
             {
               "name": "ANL",
@@ -1465,7 +1465,7 @@
             {
               "name": "GOTU",
               "description": "Gaotu Techedu Inc ADR",
-              "value": 442
+              "value": 443
             },
             {
               "name": "IQ",
@@ -1475,17 +1475,17 @@
             {
               "name": "HUYA",
               "description": "HUYA Inc ADR",
-              "value": 413
-            },
-            {
-              "name": "ZKH",
-              "description": "ZKH Group Ltd ADR",
-              "value": 369
+              "value": 411
             },
             {
               "name": "API",
               "description": "Agora Inc ADR",
               "value": 368
+            },
+            {
+              "name": "ZKH",
+              "description": "ZKH Group Ltd ADR",
+              "value": 365
             },
             {
               "name": "WDH",
@@ -1495,7 +1495,7 @@
             {
               "name": "JXG",
               "description": "JX Luxventure Group Inc",
-              "value": 357
+              "value": 356
             },
             {
               "name": "JKS",
@@ -1505,7 +1505,7 @@
             {
               "name": "DDL",
               "description": "Dingdong (Cayman) Ltd ADR",
-              "value": 330
+              "value": 334
             },
             {
               "name": "SOHU",
@@ -1515,7 +1515,7 @@
             {
               "name": "NOAH",
               "description": "Noah Holdings Ltd ADR",
-              "value": 320
+              "value": 321
             },
             {
               "name": "KXIN",
@@ -1530,7 +1530,7 @@
             {
               "name": "YSG",
               "description": "Yatsen Holding Ltd ADR",
-              "value": 261
+              "value": 264
             },
             {
               "name": "HTT",
@@ -1565,7 +1565,7 @@
             {
               "name": "SY",
               "description": "So-Young International Inc ADR",
-              "value": 176
+              "value": 175
             },
             {
               "name": "BZUN",
@@ -1588,11 +1588,6 @@
               "value": 143
             },
             {
-              "name": "LANV",
-              "description": "Lanvin Group Holdings Limited",
-              "value": 141
-            },
-            {
               "name": "LOT",
               "description": "Lotus Technology Inc ADR",
               "value": 137
@@ -1603,6 +1598,11 @@
               "value": 136
             },
             {
+              "name": "LANV",
+              "description": "Lanvin Group Holdings Limited",
+              "value": 132
+            },
+            {
               "name": "BGM",
               "description": "BGM Group Ltd",
               "value": 125
@@ -1610,7 +1610,7 @@
             {
               "name": "CAAS",
               "description": "China Automotive Systems Inc",
-              "value": 121
+              "value": 119
             },
             {
               "name": "ZKIN",
@@ -1630,12 +1630,12 @@
             {
               "name": "EC",
               "description": "Ecopetrol SA ADR",
-              "value": 25030
+              "value": 25020
             },
             {
               "name": "CIB",
               "description": "Grupo Cibest SA ADR",
-              "value": 19301
+              "value": 19300
             },
             {
               "name": "AVAL",
@@ -1675,7 +1675,7 @@
             {
               "name": "NVO",
               "description": "Novo Nordisk ADR",
-              "value": 180797
+              "value": 180842
             },
             {
               "name": "GMAB",
@@ -1695,12 +1695,12 @@
             {
               "name": "NOK",
               "description": "Nokia Corp ADR",
-              "value": 46771
+              "value": 46743
             },
             {
               "name": "AS",
               "description": "Amer Sports Inc",
-              "value": 17871
+              "value": 17874
             }
           ]
         },
@@ -1710,7 +1710,7 @@
             {
               "name": "TTE",
               "description": "TotalEnergies SE",
-              "value": 188606
+              "value": 188584
             },
             {
               "name": "SNY",
@@ -1725,7 +1725,7 @@
             {
               "name": "CSTM",
               "description": "Constellium SE",
-              "value": 2761
+              "value": 2762
             },
             {
               "name": "NBTX",
@@ -1755,7 +1755,7 @@
             {
               "name": "IVA",
               "description": "Inventiva ADR",
-              "value": 178
+              "value": 181
             },
             {
               "name": "LAFA",
@@ -1775,12 +1775,12 @@
             {
               "name": "SAP",
               "description": "Sap SE ADR",
-              "value": 233385
+              "value": 233340
             },
             {
               "name": "DB",
               "description": "Deutsche Bank AG",
-              "value": 58986
+              "value": 59004
             },
             {
               "name": "BNTX",
@@ -1790,12 +1790,12 @@
             {
               "name": "INIO",
               "description": "Innio NV",
-              "value": 11362
+              "value": 11355
             },
             {
               "name": "FMS",
               "description": "Fresenius Medical Care AG ADR",
-              "value": 10979
+              "value": 10977
             },
             {
               "name": "LUXE",
@@ -1810,7 +1810,7 @@
             {
               "name": "NNNN",
               "description": "Anbio Biotechnology",
-              "value": 668
+              "value": 669
             },
             {
               "name": "EVO",
@@ -1820,7 +1820,7 @@
             {
               "name": "JMIA",
               "description": "Jumia Technologies Ag ADR",
-              "value": 500
+              "value": 498
             },
             {
               "name": "TRVG",
@@ -1845,7 +1845,7 @@
             {
               "name": "ECO",
               "description": "Okeanis Eco Tankers Corp",
-              "value": 3639
+              "value": 3636
             },
             {
               "name": "SBLK",
@@ -1855,17 +1855,17 @@
             {
               "name": "DAC",
               "description": "Danaos Corp",
-              "value": 2807
+              "value": 2814
             },
             {
               "name": "NMM",
               "description": "Navios Maritime Partners LP",
-              "value": 2776
+              "value": 2774
             },
             {
               "name": "GSL",
               "description": "Global Ship Lease Inc",
-              "value": 1548
+              "value": 1549
             },
             {
               "name": "TEN",
@@ -1875,7 +1875,7 @@
             {
               "name": "CCEC",
               "description": "Capital Clean Energy Carriers Corp",
-              "value": 1235
+              "value": 1229
             },
             {
               "name": "ESEA",
@@ -1910,12 +1910,12 @@
             {
               "name": "HMR",
               "description": "Heidmar Maritime Holdings Corp",
-              "value": 115
+              "value": 114
             },
             {
               "name": "DLNG",
               "description": "Dynagas LNG Partners LP",
-              "value": 109
+              "value": 110
             }
           ]
         },
@@ -1925,7 +1925,7 @@
             {
               "name": "PUK",
               "description": "Prudential plc ADR",
-              "value": 29503
+              "value": 29515
             },
             {
               "name": "FUTU",
@@ -1965,7 +1965,7 @@
             {
               "name": "MFI",
               "description": "mF International Ltd",
-              "value": 411
+              "value": 413
             },
             {
               "name": "PHOE",
@@ -1988,14 +1988,14 @@
               "value": 298
             },
             {
-              "name": "MSC",
-              "description": "Studio City International Holdings Ltd ADR",
-              "value": 191
-            },
-            {
               "name": "COPL",
               "description": "Copley Acquisition Corp",
               "value": 191
+            },
+            {
+              "name": "MSC",
+              "description": "Studio City International Holdings Ltd ADR",
+              "value": 188
             },
             {
               "name": "PRE",
@@ -2005,12 +2005,12 @@
             {
               "name": "BIII",
               "description": "Black Spade Acquisition III Co",
-              "value": 126
+              "value": 123
             },
             {
               "name": "GSIW",
               "description": "Garden Stage Ltd",
-              "value": 125
+              "value": 120
             },
             {
               "name": "ATGL",
@@ -2018,14 +2018,14 @@
               "value": 117
             },
             {
-              "name": "WTF",
-              "description": "Waton Financial Ltd",
-              "value": 107
-            },
-            {
               "name": "BMHL",
               "description": "Bluemount Holdings Ltd",
-              "value": 105
+              "value": 109
+            },
+            {
+              "name": "WTF",
+              "description": "Waton Financial Ltd",
+              "value": 104
             }
           ]
         },
@@ -2035,12 +2035,12 @@
             {
               "name": "HDB",
               "description": "HDFC Bank Ltd ADR",
-              "value": 140342
+              "value": 140316
             },
             {
               "name": "IBN",
               "description": "ICICI Bank Ltd ADR",
-              "value": 132675
+              "value": 132657
             },
             {
               "name": "INFY",
@@ -2055,7 +2055,7 @@
             {
               "name": "RDY",
               "description": "Dr. Reddy's Laboratories Ltd ADR",
-              "value": 12073
+              "value": 12063
             },
             {
               "name": "MMYT",
@@ -2080,7 +2080,7 @@
             {
               "name": "TLK",
               "description": "Telkom Indonesia (Persero) Tbk PT ADR",
-              "value": 11225
+              "value": 11235
             },
             {
               "name": "PLBL",
@@ -2095,32 +2095,32 @@
             {
               "name": "ACN",
               "description": "Accenture plc",
-              "value": 136395
+              "value": 136389
             },
             {
               "name": "ETN",
               "description": "Eaton Corp Plc",
-              "value": 128729
+              "value": 128648
             },
             {
               "name": "MDT",
               "description": "Medtronic Plc",
-              "value": 114030
+              "value": 114043
             },
             {
               "name": "TT",
               "description": "Trane Technologies plc",
-              "value": 85312
+              "value": 85319
             },
             {
               "name": "JCI",
               "description": "Johnson Controls International plc",
-              "value": 84922
+              "value": 84946
             },
             {
               "name": "AON",
               "description": "Aon Plc",
-              "value": 69154
+              "value": 69142
             },
             {
               "name": "TEL",
@@ -2135,7 +2135,7 @@
             {
               "name": "AER",
               "description": "Aercap Holdings NV",
-              "value": 26486
+              "value": 26489
             },
             {
               "name": "SW",
@@ -2150,7 +2150,7 @@
             {
               "name": "ALLE",
               "description": "Allegion plc",
-              "value": 15380
+              "value": 15382
             },
             {
               "name": "JAZZ",
@@ -2160,7 +2160,7 @@
             {
               "name": "JHX",
               "description": "James Hardie Industries plc",
-              "value": 13849
+              "value": 13855
             },
             {
               "name": "ALKS",
@@ -2170,7 +2170,7 @@
             {
               "name": "DOLE",
               "description": "Dole plc",
-              "value": 1339
+              "value": 1340
             },
             {
               "name": "CMPR",
@@ -2205,7 +2205,7 @@
             {
               "name": "TEVA",
               "description": "Teva- Pharmaceutical Industries Ltd",
-              "value": 45961
+              "value": 45985
             },
             {
               "name": "ESLT",
@@ -2220,7 +2220,7 @@
             {
               "name": "TSEM",
               "description": "Tower Semiconductor Ltd",
-              "value": 14511
+              "value": 14498
             },
             {
               "name": "ENLT",
@@ -2240,7 +2240,7 @@
             {
               "name": "ICL",
               "description": "ICL Group Ltd",
-              "value": 5828
+              "value": 5821
             },
             {
               "name": "NICE",
@@ -2330,7 +2330,7 @@
             {
               "name": "SMWB",
               "description": "Similarweb Ltd",
-              "value": 758
+              "value": 757
             },
             {
               "name": "INMD",
@@ -2345,7 +2345,7 @@
             {
               "name": "KRNT",
               "description": "Kornit Digital Ltd",
-              "value": 609
+              "value": 610
             },
             {
               "name": "NEXN",
@@ -2365,7 +2365,7 @@
             {
               "name": "ENTX",
               "description": "Entera Bio Ltd",
-              "value": 531
+              "value": 534
             },
             {
               "name": "KMDA",
@@ -2385,7 +2385,7 @@
             {
               "name": "GILT",
               "description": "Gilat Satellite Networks",
-              "value": 382
+              "value": 380
             },
             {
               "name": "PERI",
@@ -2398,13 +2398,13 @@
               "value": 279
             },
             {
-              "name": "AUDC",
-              "description": "Audiocodes",
-              "value": 256
-            },
-            {
               "name": "ELLO",
               "description": "Ellomay Capital Ltd",
+              "value": 266
+            },
+            {
+              "name": "AUDC",
+              "description": "Audiocodes",
               "value": 256
             },
             {
@@ -2415,7 +2415,7 @@
             {
               "name": "NNDM",
               "description": "Nano Dimension Ltd ADR",
-              "value": 220
+              "value": 223
             },
             {
               "name": "CRNT",
@@ -2430,7 +2430,7 @@
             {
               "name": "MDWD",
               "description": "MediWound Ltd",
-              "value": 201
+              "value": 200
             },
             {
               "name": "CGEN",
@@ -2455,7 +2455,7 @@
             {
               "name": "RACE",
               "description": "Ferrari NV",
-              "value": 72213
+              "value": 72205
             },
             {
               "name": "BSP",
@@ -2465,7 +2465,7 @@
             {
               "name": "STVN",
               "description": "Stevanato Group Spa",
-              "value": 4098
+              "value": 4092
             },
             {
               "name": "ZGN",
@@ -2490,47 +2490,47 @@
             {
               "name": "TM",
               "description": "Toyota Motor Corp ADR",
-              "value": 261991
+              "value": 261985
             },
             {
               "name": "MUFG",
               "description": "Mitsubishi UFJ Financial Group Inc ADR",
-              "value": 212476
+              "value": 212560
             },
             {
               "name": "SONY",
               "description": "Sony Group Corp ADR",
-              "value": 152926
+              "value": 152868
             },
             {
               "name": "SMFG",
               "description": "Sumitomo Mitsui Financial Group Inc ADR",
-              "value": 138377
+              "value": 138440
             },
             {
               "name": "MFG",
               "description": "Mizuho Financial Group Inc ADR",
-              "value": 111086
+              "value": 111266
             },
             {
               "name": "TAK",
               "description": "Takeda Pharmaceutical Co ADR",
-              "value": 68938
+              "value": 68954
             },
             {
               "name": "HMC",
               "description": "Honda Motor ADR",
-              "value": 46093
+              "value": 46106
             },
             {
               "name": "IX",
               "description": "Orix Corp ADR",
-              "value": 36316
+              "value": 36338
             },
             {
               "name": "NMR",
               "description": "Nomura Holdings Inc ADR",
-              "value": 25163
+              "value": 25193
             },
             {
               "name": "PAYP",
@@ -2585,7 +2585,7 @@
             {
               "name": "MT",
               "description": "ArcelorMittal SA",
-              "value": 45785
+              "value": 45770
             },
             {
               "name": "TS",
@@ -2600,17 +2600,17 @@
             {
               "name": "TX",
               "description": "Ternium SA ADR",
-              "value": 10385
+              "value": 10377
             },
             {
               "name": "CAAP",
               "description": "Corporacion America Airports SA",
-              "value": 3921
+              "value": 3916
             },
             {
               "name": "AMBP",
               "description": "Ardagh Metal Packaging SA",
-              "value": 2656
+              "value": 2660
             },
             {
               "name": "GLOB",
@@ -2620,17 +2620,17 @@
             {
               "name": "CRTO",
               "description": "Criteo S.A",
-              "value": 1483
+              "value": 1485
             },
             {
               "name": "NEXA",
               "description": "Nexa Resources SA",
-              "value": 1311
+              "value": 1310
             },
             {
               "name": "AGRO",
               "description": "Adecoagro SA",
-              "value": 1233
+              "value": 1232
             },
             {
               "name": "ALVO",
@@ -2645,7 +2645,7 @@
             {
               "name": "AUNA",
               "description": "Auna SA",
-              "value": 258
+              "value": 257
             },
             {
               "name": "OEC",
@@ -2660,17 +2660,17 @@
             {
               "name": "AMX",
               "description": "America Movil SAB de CV ADR",
-              "value": 75775
+              "value": 75790
             },
             {
               "name": "FMX",
               "description": "Fomento Economico Mexicano SAB de CV ADR",
-              "value": 40265
+              "value": 40249
             },
             {
               "name": "KOF",
               "description": "Coca-Cola Femsa SAB de CV ADR",
-              "value": 23277
+              "value": 23344
             },
             {
               "name": "CX",
@@ -2685,17 +2685,17 @@
             {
               "name": "TBBB",
               "description": "BBB Foods Inc",
-              "value": 8004
+              "value": 8002
             },
             {
               "name": "ASR",
               "description": "Grupo Aeroportuario Del Sureste SA ADR",
-              "value": 6717
+              "value": 6712
             },
             {
               "name": "VIST",
               "description": "Vista Energy SAB de CV ADR",
-              "value": 5710
+              "value": 5711
             },
             {
               "name": "OMAB",
@@ -2705,7 +2705,7 @@
             {
               "name": "VTMX",
               "description": "Corporacion Inmobiliaria Vesta Sab ADR",
-              "value": 3463
+              "value": 3460
             },
             {
               "name": "SIM",
@@ -2715,22 +2715,22 @@
             {
               "name": "AERO",
               "description": "Grupo Aeromexico SAB de CV ADR",
-              "value": 2436
+              "value": 2438
             },
             {
               "name": "SIND",
               "description": "Sinda Ltd",
-              "value": 1629
+              "value": 1621
             },
             {
               "name": "VLRS",
               "description": "Controladora Vuela Cia De Aviacion ADR",
-              "value": 994
+              "value": 992
             },
             {
               "name": "TV",
               "description": "Grupo Televisa SAB ADR",
-              "value": 912
+              "value": 910
             },
             {
               "name": "BWMX",
@@ -2740,7 +2740,7 @@
             {
               "name": "WENC",
               "description": "West Enclave Merger Corp",
-              "value": 163
+              "value": 165
             }
           ]
         },
@@ -2750,12 +2750,12 @@
             {
               "name": "STNG",
               "description": "Scorpio Tankers Inc",
-              "value": 4284
+              "value": 4283
             },
             {
               "name": "CMRE",
               "description": "Costamare Inc",
-              "value": 1728
+              "value": 1727
             },
             {
               "name": "SB",
@@ -2780,7 +2780,7 @@
             {
               "name": "ING",
               "description": "ING Groep NV ADR",
-              "value": 83295
+              "value": 83321
             },
             {
               "name": "ARGX",
@@ -2800,12 +2800,12 @@
             {
               "name": "PHG",
               "description": "Koninklijke Philips NV ADR",
-              "value": 27954
+              "value": 27964
             },
             {
               "name": "NBIS",
               "description": "Nebius Group NV",
-              "value": 25834
+              "value": 25828
             },
             {
               "name": "JBS",
@@ -2815,22 +2815,22 @@
             {
               "name": "AEG",
               "description": "Aegon Ltd",
-              "value": 12792
+              "value": 12800
             },
             {
               "name": "MICC",
               "description": "Magnum Ice Cream Company NV",
-              "value": 12080
+              "value": 12074
             },
             {
               "name": "QGEN",
               "description": "Qiagen NV",
-              "value": 9978
+              "value": 9976
             },
             {
               "name": "STLA",
               "description": "Stellantis N.V",
-              "value": 8782
+              "value": 8796
             },
             {
               "name": "NAMS",
@@ -2845,7 +2845,7 @@
             {
               "name": "QURE",
               "description": "uniQure NV",
-              "value": 1283
+              "value": 1284
             },
             {
               "name": "PHAR",
@@ -2870,7 +2870,7 @@
             {
               "name": "EQNR",
               "description": "Equinor ASA ADR",
-              "value": 94004
+              "value": 93980
             },
             {
               "name": "OPRA",
@@ -2890,7 +2890,7 @@
             {
               "name": "BLX",
               "description": "Bladex Inc",
-              "value": 1799
+              "value": 1806
             }
           ]
         },
@@ -2900,17 +2900,17 @@
             {
               "name": "BAP",
               "description": "Credicorp Ltd",
-              "value": 27328
+              "value": 27349
             },
             {
               "name": "IFS",
               "description": "Intercorp Financial Services Inc",
-              "value": 5451
+              "value": 5448
             },
             {
               "name": "BVN",
               "description": "Compania de Minas Buenaventura SA ADR",
-              "value": 5038
+              "value": 5036
             },
             {
               "name": "CPAC",
@@ -2935,7 +2935,7 @@
             {
               "name": "SE",
               "description": "Sea Ltd ADR",
-              "value": 40317
+              "value": 40294
             },
             {
               "name": "TCOM",
@@ -2950,7 +2950,7 @@
             {
               "name": "HAFN",
               "description": "Hafnia Ltd",
-              "value": 4904
+              "value": 4898
             },
             {
               "name": "JOYY",
@@ -2960,12 +2960,12 @@
             {
               "name": "BWLP",
               "description": "BW LPG Limited",
-              "value": 3699
+              "value": 3696
             },
             {
               "name": "KEN",
               "description": "Kenon Holdings Ltd",
-              "value": 3666
+              "value": 3667
             },
             {
               "name": "KARO",
@@ -2985,7 +2985,7 @@
             {
               "name": "CYD",
               "description": "China Yuchai International",
-              "value": 735
+              "value": 736
             },
             {
               "name": "TIGR",
@@ -3015,7 +3015,7 @@
             {
               "name": "EGG",
               "description": "Enigmatig Ltd",
-              "value": 381
+              "value": 379
             },
             {
               "name": "GCL",
@@ -3080,12 +3080,12 @@
             {
               "name": "GFI",
               "description": "Gold Fields Ltd ADR",
-              "value": 30940
+              "value": 30962
             },
             {
               "name": "HMY",
               "description": "Harmony Gold Mining Co Ltd ADR",
-              "value": 8637
+              "value": 8640
             },
             {
               "name": "SSL",
@@ -3095,12 +3095,12 @@
             {
               "name": "SBSW",
               "description": "Sibanye Stillwater Limited ADR",
-              "value": 6112
+              "value": 6120
             },
             {
               "name": "DRD",
               "description": "DRDGold Ltd ADR",
-              "value": 1887
+              "value": 1890
             },
             {
               "name": "LSAK",
@@ -3120,27 +3120,27 @@
             {
               "name": "KB",
               "description": "KB Financial Group Inc ADR",
-              "value": 37212
+              "value": 37120
             },
             {
               "name": "SHG",
               "description": "Shinhan Financial Group Co Ltd ADR",
-              "value": 29130
+              "value": 29121
             },
             {
               "name": "WF",
               "description": "Woori Financial Group Inc ADR",
-              "value": 16405
+              "value": 16366
             },
             {
               "name": "PKX",
               "description": "POSCO Holdings Inc ADR",
-              "value": 16140
+              "value": 16146
             },
             {
               "name": "KEP",
               "description": "Korea Electric Power Corp ADR",
-              "value": 12807
+              "value": 12801
             },
             {
               "name": "SKM",
@@ -3150,7 +3150,7 @@
             {
               "name": "KT",
               "description": "KT Corp ADR",
-              "value": 8269
+              "value": 8276
             },
             {
               "name": "LPL",
@@ -3180,12 +3180,12 @@
             {
               "name": "SAN",
               "description": "Banco Santander SA ADR",
-              "value": 163237
+              "value": 163093
             },
             {
               "name": "BBVA",
               "description": "Banco Bilbao Vizcaya Argentaria SA ADR",
-              "value": 124882
+              "value": 124909
             },
             {
               "name": "GRFS",
@@ -3200,7 +3200,7 @@
             {
               "name": "SPOT",
               "description": "Spotify Technology SA",
-              "value": 128254
+              "value": 128240
             },
             {
               "name": "ERIC",
@@ -3210,17 +3210,17 @@
             {
               "name": "ALV",
               "description": "Autoliv Inc",
-              "value": 8465
+              "value": 8466
+            },
+            {
+              "name": "VCRE",
+              "description": "Vicore Pharma Holding AB ADR",
+              "value": 330
             },
             {
               "name": "OTLY",
               "description": "Oatly Group AB ADR",
               "value": 328
-            },
-            {
-              "name": "VCRE",
-              "description": "Vicore Pharma Holding AB ADR",
-              "value": 325
             },
             {
               "name": "PSNY",
@@ -3230,7 +3230,7 @@
             {
               "name": "ENRD",
               "description": "Einride AB ADR",
-              "value": 126
+              "value": 125
             }
           ]
         },
@@ -3240,22 +3240,22 @@
             {
               "name": "NVS",
               "description": "Novartis AG ADR",
-              "value": 275177
+              "value": 275205
             },
             {
               "name": "CB",
               "description": "Chubb Limited",
-              "value": 139149
+              "value": 139165
             },
             {
               "name": "UBS",
               "description": "UBS Group AG",
-              "value": 133044
+              "value": 133059
             },
             {
               "name": "GRMN",
               "description": "Garmin Ltd",
-              "value": 55456
+              "value": 55462
             },
             {
               "name": "ONC",
@@ -3265,17 +3265,17 @@
             {
               "name": "STM",
               "description": "ST Microelectronics",
-              "value": 39660
+              "value": 39674
             },
             {
               "name": "ALC",
               "description": "Alcon Inc",
-              "value": 37043
+              "value": 37048
             },
             {
               "name": "AMCR",
               "description": "Amcor Plc",
-              "value": 18834
+              "value": 18827
             },
             {
               "name": "LOGI",
@@ -3285,17 +3285,17 @@
             {
               "name": "RIG",
               "description": "Transocean Ltd",
-              "value": 10113
+              "value": 10092
             },
             {
               "name": "ONON",
               "description": "On Holding AG",
-              "value": 9511
+              "value": 9507
             },
             {
               "name": "APTV",
               "description": "Aptiv Plc",
-              "value": 7418
+              "value": 7421
             },
             {
               "name": "SRAD",
@@ -3310,7 +3310,7 @@
             {
               "name": "VGNT",
               "description": "Versigent Plc",
-              "value": 3393
+              "value": 3394
             },
             {
               "name": "WWB",
@@ -3325,12 +3325,12 @@
             {
               "name": "VVVV",
               "description": "vVARDIS Holding AG",
-              "value": 920
+              "value": 918
             },
             {
               "name": "SLSR",
               "description": "Solaris Resources Inc",
-              "value": 749
+              "value": 752
             },
             {
               "name": "AEBI",
@@ -3355,7 +3355,7 @@
             {
               "name": "LAES",
               "description": "SEALSQ Corp",
-              "value": 448
+              "value": 451
             },
             {
               "name": "VRXA",
@@ -3365,7 +3365,7 @@
             {
               "name": "ADCT",
               "description": "Adc Therapeutics SA",
-              "value": 197
+              "value": 196
             },
             {
               "name": "ACIU",
@@ -3380,12 +3380,12 @@
             {
               "name": "TSM",
               "description": "Taiwan Semiconductor Manufacturing ADR",
-              "value": 1771287
+              "value": 1770561
             },
             {
               "name": "ASX",
               "description": "ASE Technology Holding CoLtd ADR",
-              "value": 67607
+              "value": 67618
             },
             {
               "name": "CHT",
@@ -3395,12 +3395,12 @@
             {
               "name": "UMC",
               "description": "United Micro Electronics ADR",
-              "value": 31139
+              "value": 31114
             },
             {
               "name": "HIMX",
               "description": "Himax Technologies ADR",
-              "value": 1316
+              "value": 1317
             },
             {
               "name": "IMOS",
@@ -3430,17 +3430,17 @@
             {
               "name": "TKC",
               "description": "Turkcell Iletisim Hizmetleri A.S ADR",
-              "value": 3453
+              "value": 3449
             },
             {
               "name": "HEPS",
               "description": "D-MARKET Electronic Services & Trading ADR",
-              "value": 611
+              "value": 616
             },
             {
               "name": "MRT",
               "description": "Marti Technologies Inc",
-              "value": 130
+              "value": 133
             }
           ]
         },
@@ -3470,7 +3470,7 @@
             {
               "name": "IRAB",
               "description": "Iris Acquisition Corp II",
-              "value": 233
+              "value": 232
             }
           ]
         },
@@ -3480,17 +3480,17 @@
             {
               "name": "SHEL",
               "description": "Shell Plc ADR",
-              "value": 276930
+              "value": 276902
             },
             {
               "name": "AZN",
               "description": "Astrazeneca plc",
-              "value": 272419
+              "value": 272435
             },
             {
               "name": "HSBC",
               "description": "HSBC Holdings plc ADR",
-              "value": 264453
+              "value": 264470
             },
             {
               "name": "LIN",
@@ -3500,22 +3500,22 @@
             {
               "name": "ARM",
               "description": "Arm Holdings Plc ADR",
-              "value": 187678
+              "value": 187560
             },
             {
               "name": "UL",
               "description": "Unilever plc ADR",
-              "value": 139267
+              "value": 139245
             },
             {
               "name": "RIO",
               "description": "Rio Tinto plc ADR",
-              "value": 131038
+              "value": 131046
             },
             {
               "name": "BTI",
               "description": "British American Tobacco Plc ADR",
-              "value": 124210
+              "value": 124221
             },
             {
               "name": "BP",
@@ -3530,7 +3530,7 @@
             {
               "name": "NGG",
               "description": "National Grid Plc ADR",
-              "value": 80548
+              "value": 80553
             },
             {
               "name": "RELX",
@@ -3550,22 +3550,22 @@
             {
               "name": "NWG",
               "description": "NatWest Group Plc ADR",
-              "value": 59950
+              "value": 59931
             },
             {
               "name": "DEO",
               "description": "Diageo plc ADR",
-              "value": 53613
+              "value": 53599
             },
             {
               "name": "CCEP",
               "description": "Coca-Cola Europacific Partners Plc",
-              "value": 50580
+              "value": 50571
             },
             {
               "name": "HLN",
               "description": "Haleon plc ADR",
-              "value": 40283
+              "value": 40261
             },
             {
               "name": "VOD",
@@ -3585,22 +3585,22 @@
             {
               "name": "IHG",
               "description": "Intercontinental Hotels Group ADR",
-              "value": 25181
+              "value": 25192
             },
             {
               "name": "NVT",
               "description": "nVent Electric plc",
-              "value": 19132
+              "value": 19128
             },
             {
               "name": "LYB",
               "description": "LyondellBasell Industries NV",
-              "value": 15175
+              "value": 15176
             },
             {
               "name": "CNH",
               "description": "CNH Industrial NV",
-              "value": 14485
+              "value": 14491
             },
             {
               "name": "WSE",
@@ -3610,22 +3610,22 @@
             {
               "name": "SNN",
               "description": "Smith & Nephew plc ADR",
-              "value": 13139
+              "value": 13145
             },
             {
               "name": "RTO",
               "description": "Rentokil Initial Plc ADR",
-              "value": 12230
+              "value": 12225
             },
             {
               "name": "PNR",
               "description": "Pentair plc",
-              "value": 10363
+              "value": 10362
             },
             {
               "name": "PSO",
               "description": "Pearson plc ADR",
-              "value": 10105
+              "value": 10102
             },
             {
               "name": "KNSA",
@@ -3635,22 +3635,22 @@
             {
               "name": "KLAR",
               "description": "Klarna Group plc",
-              "value": 7768
+              "value": 7773
             },
             {
               "name": "SGHC",
               "description": "Super Group (SGHC) Limited",
-              "value": 5833
+              "value": 5823
             },
             {
               "name": "WPP",
               "description": "WPP Plc ADR",
-              "value": 5662
+              "value": 5667
             },
             {
               "name": "DPC",
               "description": "DPC Holdings PLC",
-              "value": 5260
+              "value": 5257
             },
             {
               "name": "LIVN",
@@ -3675,12 +3675,12 @@
             {
               "name": "IHS",
               "description": "IHS Holding Ltd",
-              "value": 2871
+              "value": 2869
             },
             {
               "name": "SMDS",
               "description": "DS Smith Plc ADR",
-              "value": 2794
+              "value": 2797
             },
             {
               "name": "CDLR",
@@ -3695,7 +3695,7 @@
             {
               "name": "NOMD",
               "description": "Nomad Foods Limited",
-              "value": 1661
+              "value": 1663
             },
             {
               "name": "BRSL",
@@ -3725,12 +3725,12 @@
             {
               "name": "CLVT",
               "description": "Clarivate Plc",
-              "value": 1344
+              "value": 1337
             },
             {
               "name": "NWCL",
               "description": "Newcleo plc",
-              "value": 1331
+              "value": 1322
             },
             {
               "name": "SLN",
@@ -3745,7 +3745,7 @@
             {
               "name": "CRML",
               "description": "Critical Metals Corp",
-              "value": 874
+              "value": 878
             },
             {
               "name": "BUR",
@@ -3760,7 +3760,7 @@
             {
               "name": "VTEX",
               "description": "Vtex",
-              "value": 508
+              "value": 510
             },
             {
               "name": "GSM",
@@ -3795,7 +3795,7 @@
             {
               "name": "LZM",
               "description": "Lifezone Metals Ltd",
-              "value": 339
+              "value": 335
             },
             {
               "name": "AFRI",
@@ -3868,5 +3868,5 @@
     }
   ],
   "duplicateTickers": 2,
-  "hash": "859D31EE415ADE047EA56826416902FEC836B949D0851A7E1CCF4DAEBFC89B85"
+  "hash": "2577607F3105E20E49E8F1F616BF7B545C53813E97BC0B37BC9AC73A0FCC5977"
 }
